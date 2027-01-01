@@ -18,13 +18,13 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Apple Journal Alternative – Remember, Your Journal on a Map">
-  <meta property="og:description" content="An Apple Journal alternative with a map, 100 categories, and a way to look back. One-time €4.99, no subscription, GDPR compliant.">
+  <meta property="og:description" content="An Apple Journal alternative with a map, categories, and a way to look back. One-time payment, no subscription, GDPR compliant.">
   <meta property="og:url" content="https://remember-journal.com/apple-journal-alternative/">
   <meta property="og:image" content="https://remember-journal.com/images/screen-en-list.jpg">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Apple Journal Alternative – Remember, Your Journal on a Map">
-  <meta name="twitter:description" content="Map, 100 categories, one-time €4.99. No subscription.">
+  <meta name="twitter:description" content="Map, categories, one-time payment. No subscription.">
   <meta name="twitter:image" content="https://remember-journal.com/images/screen-en-list.jpg">
 
   <!-- Schema.org: MobileApplication -->
@@ -35,13 +35,12 @@
     "name": "Remember – Life Journal",
     "operatingSystem": "iOS 17+",
     "applicationCategory": "LifestyleApplication",
-    "description": "An Apple Journal alternative for iPhone with an interactive map, 100 categories, filters, and star ratings. One-time purchase, no subscription, GDPR compliant.",
+    "description": "An Apple Journal alternative for iPhone with an interactive map, categories, filters, and star ratings. One-time purchase, no subscription, GDPR compliant.",
     "url": "https://remember-journal.com",
     "downloadUrl": "https://apps.apple.com/app/id6762295068?ct=apple_journal_alt",
-    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Bavaria", "addressCountry": "DE" } },
+    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Munich", "addressCountry": "DE" } },
     "offers": [
-      { "@type": "Offer", "name": "Free (up to 100 entries)", "price": "0", "priceCurrency": "EUR" },
-      { "@type": "Offer", "name": "Unlimited (one-time)", "price": "4.99", "priceCurrency": "EUR", "description": "One-time purchase, no subscription, unlimited entries forever" }
+      { "@type": "Offer", "name": "Free (up to 100 entries)", "price": "0", "priceCurrency": "EUR" }
     ]
   }
   </script>
@@ -65,7 +64,7 @@
       {
         "@type": "Question",
         "name": "Is Remember free?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes, free up to 100 entries. To unlock unlimited entries and all 100 categories there's a one-time €4.99 purchase — no subscription." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes, free up to 100 entries. To unlock unlimited entries and all categories there's a one-time purchase — no subscription." }
       },
       {
         "@type": "Question",
@@ -240,6 +239,18 @@
     .footer-copy { font-size: 0.82rem; }
 
     :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+      .related { padding: 3.5rem 1.5rem; background: #faf7f5; }
+    .related-in { max-width: 1000px; margin: 0 auto; }
+    .related h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 1.25rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; }
+    .related-grid a { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .related-grid a:hover { border-color: #E8593C; }
+    .related-grid strong { display: block; color: #1a1a1a; font-size: 1.02rem; margin-bottom: 0.2rem; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -265,10 +276,10 @@
       <div class="hero-text">
         <div class="hero-badge">Apple Journal Alternative</div>
         <h1>The Apple Journal alternative that puts your life <em>on a map</em></h1>
-        <p class="hero-sub">Apple Journal is a good place to start. But entries pile up with no real way to organise them, search them, or look back. Remember gives your journal a map, 100 categories, and a way to actually revisit everything you've captured.</p>
+        <p class="hero-sub">Apple Journal is a good place to start. Remember is for what comes after: every entry gets a category, a rating and a place on your map, so you can find it again.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://apps.apple.com/app/id6762295068?ct=apple_journal_alt" target="_blank" rel="noopener">Try Remember Free on App Store</a>
-          <p class="hero-trust">Free up to 100 entries · Unlock unlimited for €4.99 once · iOS 17+</p>
+          <p class="hero-trust">Free up to 100 entries · Unlock unlimited with one payment · iOS 17+</p>
         </div>
       </div>
       <div class="hero-phone">
@@ -289,18 +300,18 @@
       <div class="pain-grid">
         <div class="pain-card">
           <span class="pain-icon">📋</span>
-          <h3>One timeline, no way back</h3>
-          <p>Everything lives in a single list with limited search. After a few months, finding a specific memory means scrolling — not exploring. The app doesn't grow with your habit.</p>
+          <h3>Entries look alike</h3>
+          <p>You can keep several journals, but inside each one a concert and a hike are both just entries. In Remember, every entry has its own category, with its own icon and colour.</p>
         </div>
         <div class="pain-card">
           <span class="pain-icon">🗺️</span>
-          <h3>Places as prompts, not a map</h3>
-          <p>Apple Journal can suggest where you were, but there's no map to explore. You can't zoom out and see where your life actually went — the restaurants, trips, and spots you'd otherwise forget.</p>
+          <h3>A map, but of everything at once</h3>
+          <p>Since iOS 26, Apple Journal can show entries on a map. In Remember you can narrow the map to one category and see only your hikes, or only your restaurants.</p>
         </div>
         <div class="pain-card">
           <span class="pain-icon">🏷️</span>
-          <h3>No categories, filters, or ratings</h3>
-          <p>No way to sort by what you were doing, or mark the moments worth coming back to. Great dinners and great hikes sit side by side with no way to tell them apart or find them again.</p>
+          <h3>No categories or star ratings</h3>
+          <p>Apple Journal has no ready-made categories for what you did, and no stars for how good it was. Remember asks for both, in seconds.</p>
         </div>
       </div>
     </div>
@@ -323,13 +334,13 @@
         <div class="feature-card">
           <div class="feature-icon">🔍</div>
           <h3>Organise, filter, find</h3>
-          <p>100 categories, filters, and 1–5 star ratings. Want to see every concert this year, or your best dinners? Two taps. Your journal becomes something you can actually navigate.</p>
+          <p>Categories, filters, and 1–5 star ratings. Want to see every concert, or every dinner? One tap on the category. Your journal becomes something you can actually navigate.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">💎</div>
           <h3>Yours, and yours alone</h3>
-          <p>Like Apple Journal, everything stays on your iPhone — no account, no cloud. Unlike most alternatives, there's no subscription: free up to 100 entries, then a one-time €4.99 to unlock everything.</p>
+          <p>Like Apple Journal, everything stays on your iPhone — no account, no cloud. Unlike most alternatives, there's no subscription: free up to 100 entries, then a one-time payment to unlock everything.</p>
         </div>
 
       </div>
@@ -341,7 +352,7 @@
     <div class="section-inner">
       <div class="section-label">Side by side</div>
       <h2 class="section-title">Apple Journal vs Remember</h2>
-      <p class="section-sub">Apple Journal is free and great at guided prompts. Remember costs a one-time €4.99 if you outgrow the free tier — and gives you a map, categories, and a way to look back. Different jobs.</p>
+      <p class="section-sub">Apple Journal is free and great at guided prompts. Remember costs one payment if you outgrow the free tier — and gives you a map, categories, and a way to look back. Different jobs.</p>
       <div class="table-wrap">
         <table>
           <thead>
@@ -352,20 +363,20 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>Explorable map of entries</td><td>Location as a prompt only</td><td class="col-remember">Yes — a full map</td></tr>
-            <tr><td>Categories</td><td><span class="no">—</span></td><td class="col-remember">100 (29 free)</td></tr>
-            <tr><td>Filter &amp; search</td><td>Limited</td><td class="col-remember">By category, place &amp; rating</td></tr>
+            <tr><td>Map of entries</td><td><span class="yes">✓</span> since iOS 26</td><td class="col-remember"><span class="yes">✓</span> can be filtered by category</td></tr>
+            <tr><td>Categories</td><td><span class="no">—</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Find entries again</td><td>Search, several journals</td><td class="col-remember">By category, on the map or in the list</td></tr>
             <tr><td>Star ratings</td><td><span class="no">—</span></td><td class="col-remember">1–5 stars</td></tr>
             <tr><td>Guided AI prompts</td><td><span class="yes">✓</span></td><td class="col-remember">No — your own moments</td></tr>
             <tr><td>Where your data lives</td><td>On device</td><td class="col-remember">On device</td></tr>
             <tr><td>Account required</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✗</span></td></tr>
-            <tr><td>Price</td><td>Free</td><td class="col-remember">Free to 100 entries · €4.99 once</td></tr>
+            <tr><td>Price</td><td>Free</td><td class="col-remember">Free to 100 entries · one payment</td></tr>
             <tr><td>Subscription</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✗</span> None</td></tr>
-            <tr><td>Platform</td><td>iPhone (iOS 17+)</td><td class="col-remember">iPhone (iOS 17+)</td></tr>
+            <tr><td>Platform</td><td>iPhone, iPad, Mac</td><td class="col-remember">iPhone (iOS 17+)</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="table-note">Data correct as of July 2026. Without guarantee.</p>
+      <p class="table-note">Data correct as of January 2027. Without guarantee.</p>
     </div>
   </section>
 
@@ -406,16 +417,16 @@
       <div class="story-inner">
         <p>Apple Journal nails the basics: it's frictionless, it suggests moments from your day, and it never gets in your way. If you want to write and forget, it's genuinely good — and it's free.</p>
 
-        <p>Remember isn't here to replace quick, guided reflection. It's here for the part that comes after: making sense of everything you've captured. A map of where you've been. A way to search, filter, and find. The ability to look back at a year and actually see it.</p>
+        <p>Remember isn't here to replace quick, guided reflection. It's here for the part that comes after: making sense of everything you've captured. A map of where you've been. A way to filter and find. The ability to look back at a year and actually see it.</p>
 
-        <p>Remember is built by an indie studio from the Bavarian Alps. I built Remember because I kept wanting more from my own journal entries. Not more complexity, but more ways back in. Apple Journal is where I often write in the moment. Remember is where I make sense of it.</p>
+        <p>Remember is made by a small studio in Munich. I built Remember because I kept wanting more from my own journal entries. Not more complexity, but more ways back in. Apple Journal is where I often write in the moment. Remember is where I make sense of it.</p>
 
         <p>It's a one-person project. If you have feedback or a question, you can email me directly at <a href="mailto:support@remember-journal.com" style="color:var(--coral);text-decoration:none;">support@remember-journal.com</a> — I read and reply to everything.</p>
 
         <div class="story-sig">
           <div>
             <div class="story-sig-name">RememberApps Studio</div>
-            <div class="story-sig-text">Indie iOS Developer · Bavarian Alps 🏔️</div>
+            <div class="story-sig-text">Munich</div>
           </div>
         </div>
       </div>
@@ -437,12 +448,12 @@
 
         <details>
           <summary>Does Remember work like Apple Journal?</summary>
-          <p>The writing feels familiar — title, text, photos, location. The difference is what happens next: 100 categories, filters, star ratings, and a full map to look back through. There are no AI-generated prompts; you decide what to log and when.</p>
+          <p>The writing feels familiar — title, text, photos, location. The difference is what happens next: Categories, filters, star ratings, and a full map to look back through. There are no AI-generated prompts; you decide what to log and when.</p>
         </details>
 
         <details>
           <summary>Is Remember free?</summary>
-          <p>Yes, free up to 100 entries — enough to genuinely test whether it fits your life. To unlock unlimited entries and all 100 categories there's a one-time €4.99 purchase through the App Store. No subscription, no renewal, no hidden fees.</p>
+          <p>Yes, free up to 100 entries — enough to genuinely test whether it fits your life. To unlock unlimited entries and all categories there's a one-time purchase through the App Store. No subscription, no renewal, no hidden fees.</p>
         </details>
 
         <details>
@@ -452,9 +463,22 @@
 
         <details>
           <summary>Is my journal private?</summary>
-          <p>Yes. Like Apple Journal, your entries stay on your iPhone. There's no Remember account, no server, and no data sent anywhere. The app is made in Germany and is fully GDPR compliant. The only optional sync is Apple iCloud, controlled entirely by your own iPhone settings.</p>
+          <p>Yes. Like Apple Journal, your entries stay on your iPhone. There's no Remember account and no cloud. The app is made in Germany and is fully GDPR compliant. There is no sync to other devices.</p>
         </details>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED -->
+  <section class="related">
+    <div class="related-in">
+      <h2>Related pages</h2>
+      <div class="related-grid">
+        <a href="/"><strong>What Remember does</strong>Photo journal, activities and map in one app.</a>
+        <a href="/journal/day-one-alternative/"><strong>Day One alternative</strong>Journal without a subscription.</a>
+        <a href="/journaling-app-with-a-map/"><strong>Journal with a map</strong>See where your entries happened.</a>
+        <a href="/journal/how-to-start-a-digital-journal/"><strong>How to start a digital journal</strong>Article from Remember knowledge.</a>
       </div>
     </div>
   </section>
@@ -463,9 +487,9 @@
   <section class="cta-section">
     <div class="section-inner">
       <h2>Try Remember free on the App Store</h2>
-      <p>Made in Bavaria by an independent developer. No ads, no account, no subscription.</p>
+      <p>Made in Munich. No ads, no account, no subscription.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?ct=apple_journal_alt" target="_blank" rel="noopener">Download on App Store — Free</a>
-      <p class="cta-trust">Free to 100 entries · €4.99 once for unlimited · iOS 17+</p>
+      <p class="cta-trust">Free to 100 entries · one payment for unlimited · iOS 17+</p>
     </div>
   </section>
 
@@ -486,7 +510,7 @@
         <a href="/de/apple-journal-alternative/">Deutsche Version</a>
         <a href="mailto:support@remember-journal.com">Support</a>
       </div>
-      <div class="footer-copy">© 2026 RememberApps Studio · Made in Bavaria 🏔️</div>
+      <div class="footer-copy">© 2026 RememberApps Studio · Made in Munich</div>
     </div>
   </footer>
 

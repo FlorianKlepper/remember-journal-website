@@ -35,7 +35,7 @@
       {
         "@type": "Question",
         "name": "Is Day One or Apple Journal better?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Day One is more powerful and cross-platform but costs a yearly subscription. Apple Journal is free and simple but minimal. It depends on whether you want depth or effortless simplicity." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Day One is more powerful and cross-platform but needs a subscription for the full feature set. Apple Journal is free and simple but minimal. It depends on whether you want depth or effortless simplicity." }
       },
       {
         "@type": "Question",
@@ -45,12 +45,12 @@
       {
         "@type": "Question",
         "name": "Is there a journaling app with a map?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes — Remember pins every entry to an interactive map, which neither Day One nor Apple Journal does as a core feature." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — Remember pins every entry to an interactive map, and so do Day One and Apple Journal (since iOS 26). The difference in Remember: the map can be filtered by what you did, such as hikes, concerts or restaurants." }
       },
       {
         "@type": "Question",
         "name": "Which journaling app is best if I hate subscriptions?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Apple Journal (free) or Remember (one-time €4.99). Day One requires a subscription for full features." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Apple Journal (free) or Remember (one-time payment). Day One requires a subscription for full features." }
       }
     ]
   }
@@ -150,6 +150,18 @@
     .footer-links a:hover { color: #fff; }
     .footer-copy { font-size: 0.82rem; }
     :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+      .related { padding: 3.5rem 1.5rem; background: #faf7f5; }
+    .related-in { max-width: 1000px; margin: 0 auto; }
+    .related h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 1.25rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; }
+    .related-grid a { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .related-grid a:hover { border-color: #E8593C; }
+    .related-grid strong { display: block; color: #1a1a1a; font-size: 1.02rem; margin-bottom: 0.2rem; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -182,7 +194,7 @@
       <div class="section-label">Day One</div>
       <h2 class="section-title">The polished veteran</h2>
       <div class="prose">
-        <p>Day One is the gold standard for serious journaling. Beautiful interface, end-to-end encryption, "On This Day" memories, and it syncs across iPhone, Android, Mac and web. The catch: it's a subscription (around $49.99/year), and the free tier is tight.</p>
+        <p>Day One is the gold standard for serious journaling. Beautiful interface, end-to-end encryption, "On This Day" memories, and it syncs across iPhone, Android, Mac and web. The catch: the free plan is limited, and everything beyond it is a subscription.</p>
       </div>
       <div class="verdict-card"><strong>Best for:</strong> Committed journalers who want the most polished tool and don't mind paying yearly.</div>
     </div>
@@ -193,7 +205,7 @@
       <div class="section-label">Apple Journal</div>
       <h2 class="section-title">The free minimalist</h2>
       <div class="prose">
-        <p>Apple Journal is free, built into iOS, and frictionless. It suggests moments from your day using on-device intelligence, and everything stays on your iPhone. But it's deliberately simple: little to organise or search, no categories, and places show up only as prompts.</p>
+        <p>Apple Journal is free, built into iOS, and frictionless. It suggests moments from your day using on-device intelligence, and entries are kept on your devices and in your iCloud. Since iOS 26 it also runs on iPad and Mac and can show entries on a map. It stays deliberately simple: no ready-made categories and no ratings.</p>
       </div>
       <div class="verdict-card"><strong>Best for:</strong> People who want to write and forget, for free, inside the Apple ecosystem.</div>
     </div>
@@ -204,7 +216,7 @@
       <div class="section-label">The third option</div>
       <h2 class="section-title">Remember — a map-based journal</h2>
       <div class="prose">
-        <p>Both Day One and Apple Journal are timelines: you write, entries stack up, and you scroll back. Remember adds a dimension neither has — a map. Every entry lives where it happened, so you explore your life by place, not just by date. 100 categories, star ratings, filters. Free up to 100 entries, then a one-time €4.99 — no subscription.</p>
+        <p>Day One and Apple Journal start with the text. Remember starts with what you did: pick a category, add a photo, a note and stars, and the entry lands on your map. Then filter map or list by category, for example to see only your hikes. Free up to 100 entries, then a one-time payment — no subscription.</p>
       </div>
       <div class="verdict-card"><strong>Best for:</strong> iPhone users who want to remember where life happened, without a monthly fee.</div>
     </div>
@@ -227,33 +239,33 @@
           <tbody>
             <tr>
               <td>Price</td>
-              <td class="muted">~$49.99/year</td>
+              <td class="muted">Free plan, then subscription</td>
               <td class="muted">Free</td>
-              <td class="highlight">Free to 100 · €4.99 once</td>
+              <td class="highlight">Free to 100 · one payment</td>
             </tr>
             <tr>
               <td>Platforms</td>
               <td class="muted">iOS, Android, Mac, Web</td>
-              <td class="muted">iPhone</td>
+              <td class="muted">iPhone, iPad, Mac</td>
               <td>iPhone</td>
             </tr>
             <tr>
               <td>Map of entries</td>
-              <td class="muted">—</td>
-              <td class="muted">Location as prompt only</td>
-              <td class="highlight">Yes — full interactive map</td>
+              <td class="muted">Yes</td>
+              <td class="muted">Yes, since iOS 26</td>
+              <td class="highlight">Yes, filtered by category</td>
             </tr>
             <tr>
               <td>Categories</td>
-              <td class="muted">Limited (tags)</td>
+              <td class="muted">Tags</td>
               <td class="muted">—</td>
-              <td>100 categories</td>
+              <td>Ready-made activity categories</td>
             </tr>
             <tr>
-              <td>Filter &amp; search</td>
-              <td class="muted">Strong</td>
-              <td class="muted">Limited</td>
-              <td>By category, place, rating</td>
+              <td>Find entries again</td>
+              <td class="muted">Search and filters</td>
+              <td class="muted">Search, several journals</td>
+              <td>By category, on map or list</td>
             </tr>
             <tr>
               <td>End-to-end encryption</td>
@@ -275,7 +287,7 @@
             </tr>
             <tr>
               <td>Subscription</td>
-              <td class="muted">Yes</td>
+              <td class="muted">For more features</td>
               <td class="muted">No</td>
               <td class="highlight">No</td>
             </tr>
@@ -293,7 +305,7 @@
         <div class="winner-card">
           <h3>Want polished + cross-platform?</h3>
           <div class="winner-app">Day One</div>
-          <p>The most powerful and cross-platform journal, if you don't mind paying ~$50/year.</p>
+          <p>The most powerful and cross-platform journal, if you don't mind a subscription.</p>
         </div>
         <div class="winner-card">
           <h3>Want free + effortless?</h3>
@@ -303,7 +315,7 @@
         <div class="winner-card" style="border-color:var(--coral);">
           <h3>Want to see life on a map?</h3>
           <div class="winner-app">Remember</div>
-          <p>Keep it private, skip subscriptions, explore your life by place. Free to 100 entries, then €4.99 once.</p>
+          <p>Keep it private, skip subscriptions, explore your life by place. Free to 100 entries, then one payment.</p>
         </div>
       </div>
       <p style="margin-top:1.5rem;font-size:0.95rem;color:var(--muted);">If "explore where life happened" sounds right, Remember is worth a look.</p>
@@ -317,7 +329,7 @@
       <div class="faq-grid">
         <details>
           <summary>Is Day One or Apple Journal better?</summary>
-          <p>Day One is more powerful and cross-platform but costs a yearly subscription. Apple Journal is free and simple but minimal. It depends on whether you want depth or effortless simplicity.</p>
+          <p>Day One is more powerful and cross-platform but needs a subscription for the full feature set. Apple Journal is free and simple but minimal. It depends on whether you want depth or effortless simplicity.</p>
         </details>
         <details>
           <summary>Can I export from Day One to Apple Journal?</summary>
@@ -325,12 +337,25 @@
         </details>
         <details>
           <summary>Is there a journaling app with a map?</summary>
-          <p>Yes — Remember pins every entry to an interactive map, which neither Day One nor Apple Journal does as a core feature. Every entry lives where it happened, so you can explore your life by location.</p>
+          <p>Yes — Remember pins every entry to an interactive map, and so do Day One and Apple Journal (since iOS 26). The difference in Remember: the map can be filtered by what you did, such as hikes, concerts or restaurants.</p>
         </details>
         <details>
           <summary>Which is best if I hate subscriptions?</summary>
-          <p>Apple Journal (free) or Remember (one-time €4.99). Day One requires a subscription for full features.</p>
+          <p>Apple Journal (free) or Remember (one-time payment). Day One requires a subscription for full features.</p>
         </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED -->
+  <section class="related">
+    <div class="related-in">
+      <h2>Related pages</h2>
+      <div class="related-grid">
+        <a href="/"><strong>What Remember does</strong>Photo journal, activities and map in one app.</a>
+        <a href="/journal/day-one-alternative/"><strong>Day One alternative</strong>Journal without a subscription.</a>
+        <a href="/apple-journal-alternative/"><strong>Apple Journal alternative</strong>Categories, stars and a map for every entry.</a>
+        <a href="/journal/paper-vs-digital-journaling/"><strong>Paper or digital?</strong>Article from Remember knowledge.</a>
       </div>
     </div>
   </section>
@@ -338,9 +363,9 @@
   <section class="cta-section">
     <div class="section-inner">
       <h2>Try Remember free on the App Store →</h2>
-      <p>Made in Bavaria by an independent developer. No ads, no account, no subscription.</p>
+      <p>Made in Munich. No ads, no account, no subscription.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?ct=dayone_vs_apple" target="_blank" rel="noopener">Download on App Store — Free</a>
-      <p class="cta-trust">Free to 100 entries · €4.99 once for unlimited · iOS 17+</p>
+      <p class="cta-trust">Free to 100 entries · one payment for unlimited · iOS 17+</p>
     </div>
   </section>
 
@@ -359,7 +384,7 @@
         <a href="/datenschutz.html">Privacy</a>
         <a href="/de/day-one-vs-apple-journal/">Deutsche Version</a>
       </div>
-      <div class="footer-copy">© 2026 RememberApps Studio · Made in Bavaria 🏔️</div>
+      <div class="footer-copy">© 2026 RememberApps Studio · Made in Munich</div>
     </div>
   </footer>
 

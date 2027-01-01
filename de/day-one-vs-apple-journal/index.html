@@ -36,7 +36,7 @@
       {
         "@type": "Question",
         "name": "Ist Day One oder Apple Journal besser?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Day One ist leistungsstärker und plattformübergreifend, erfordert aber ein Jahresabo. Apple Journal ist kostenlos und einfach, aber sehr minimalistisch. Die Wahl hängt davon ab, ob du Tiefe oder reibungslose Einfachheit bevorzugst." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Day One ist leistungsstärker und plattformübergreifend, erfordert für alle Funktionen aber ein Abo. Apple Journal ist kostenlos und einfach, aber sehr minimalistisch. Die Wahl hängt davon ab, ob du Tiefe oder reibungslose Einfachheit bevorzugst." }
       },
       {
         "@type": "Question",
@@ -46,12 +46,12 @@
       {
         "@type": "Question",
         "name": "Gibt es eine Tagebuch-App mit einer Karte?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Ja – Remember pinnt jeden Eintrag auf eine interaktive Karte. Das können weder Day One noch Apple Journal als Kernfunktion. So kannst du dein Leben nach Orten erkunden, nicht nur nach Datum." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja, und auch Day One und Apple Journal (seit iOS 26) haben eine Karte. Der Unterschied bei Remember: Die Karte lässt sich nach dem filtern, was du gemacht hast, etwa Wanderungen, Konzerte oder Restaurants." }
       },
       {
         "@type": "Question",
         "name": "Welche App ist die beste, wenn ich Abos vermeide?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Apple Journal (kostenlos) oder Remember (einmalig 4,99 €). Day One erfordert für alle Funktionen ein Abo." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Apple Journal (kostenlos) oder Remember (einmal zahlen). Day One erfordert für alle Funktionen ein Abo." }
       }
     ]
   }
@@ -151,6 +151,18 @@
     .footer-links a:hover { color: #fff; }
     .footer-copy { font-size: 0.82rem; }
     :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+      .related { padding: 3.5rem 1.5rem; background: #faf7f5; }
+    .related-in { max-width: 1000px; margin: 0 auto; }
+    .related h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 1.25rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; }
+    .related-grid a { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .related-grid a:hover { border-color: #E8593C; }
+    .related-grid strong { display: block; color: #1a1a1a; font-size: 1.02rem; margin-bottom: 0.2rem; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -183,7 +195,7 @@
       <div class="section-label">Day One</div>
       <h2 class="section-title">Der ausgereifte Klassiker</h2>
       <div class="prose">
-        <p>Day One ist der Goldstandard für ernsthaftes Journaling. Schöne Oberfläche, Ende-zu-Ende-Verschlüsselung, „An diesem Tag"-Erinnerungen und Sync zwischen iPhone, Android, Mac und Web. Der Haken: Es ist ein Abo (rund 49 USD/Jahr), und die kostenlose Version ist stark eingeschränkt.</p>
+        <p>Day One ist der Goldstandard für ernsthaftes Journaling. Schöne Oberfläche, Ende-zu-Ende-Verschlüsselung, „An diesem Tag"-Erinnerungen und Sync zwischen iPhone, Android, Mac und Web. Der Haken: Die kostenlose Version ist eingeschränkt, alles darüber hinaus ist ein Abo.</p>
       </div>
       <div class="verdict-card"><strong>Am besten für:</strong> Engagierte Tagebuchschreiber, die das ausgereifteste Tool wollen und bereit sind, jährlich zu bezahlen.</div>
     </div>
@@ -194,7 +206,7 @@
       <div class="section-label">Apple Journal</div>
       <h2 class="section-title">Der kostenlose Minimalist</h2>
       <div class="prose">
-        <p>Apple Journal ist kostenlos, direkt in iOS integriert und reibungslos. Die App schlägt dir Momente aus deinem Tag vor – basierend auf Fotos, Standorten und anderen On-Device-Daten. Alles bleibt auf deinem iPhone. Aber sie ist bewusst einfach gehalten: kaum Struktur, kein Kategorien-System, Orte tauchen nur als Vorschlag auf.</p>
+        <p>Apple Journal ist kostenlos, direkt in iOS integriert und reibungslos. Die App schlägt dir Momente aus deinem Tag vor – basierend auf Fotos, Standorten und anderen On-Device-Daten. Seit iOS 26 läuft sie auch auf iPad und Mac und zeigt Einträge auf einer Karte. Sie bleibt bewusst einfach: keine fertigen Kategorien, keine Bewertungen.</p>
       </div>
       <div class="verdict-card"><strong>Am besten für:</strong> Alle, die einfach schreiben und loslassen wollen – kostenlos, im Apple-Ökosystem.</div>
     </div>
@@ -205,7 +217,7 @@
       <div class="section-label">Die dritte Option</div>
       <h2 class="section-title">Remember – ein Journal auf der Karte</h2>
       <div class="prose">
-        <p>Day One und Apple Journal sind Timelines: Du schreibst, Einträge stapeln sich, du scrollst zurück. Remember fügt eine Dimension hinzu, die beide nicht haben – eine Karte. Jeder Eintrag lebt dort, wo er passiert ist. Du erkundest dein Leben nach Ort, nicht nur nach Datum. 100 Kategorien, Sternbewertungen, Filter. Bis 100 Einträge kostenlos, danach einmalig 4,99 € – kein Abo.</p>
+        <p>Day One und Apple Journal beginnen mit dem Text. Remember beginnt mit dem, was du gemacht hast: Kategorie wählen, Foto, Notiz und Sterne dazu, und der Eintrag landet auf deiner Karte. Karte und Liste lassen sich nach Kategorie filtern, zum Beispiel nur die Wanderungen. Bis 100 Einträge kostenlos, danach einmal zahlen – kein Abo.</p>
       </div>
       <div class="verdict-card"><strong>Am besten für:</strong> iPhone-Nutzer, die sich erinnern möchten, wo das Leben stattgefunden hat – ohne Monatsgebühr.</div>
     </div>
@@ -228,33 +240,33 @@
           <tbody>
             <tr>
               <td>Preis</td>
-              <td class="muted">~49 USD/Jahr</td>
+              <td class="muted">Gratis-Stufe, dann Abo</td>
               <td class="muted">Kostenlos</td>
-              <td class="highlight">Bis 100 kostenlos · 4,99 € einmalig</td>
+              <td class="highlight">Bis 100 kostenlos · einmal zahlen</td>
             </tr>
             <tr>
               <td>Plattformen</td>
               <td class="muted">iOS, Android, Mac, Web</td>
-              <td class="muted">iPhone</td>
+              <td class="muted">iPhone, iPad, Mac</td>
               <td>iPhone</td>
             </tr>
             <tr>
               <td>Karte der Einträge</td>
-              <td class="muted">—</td>
-              <td class="muted">Nur als Vorschlag</td>
-              <td class="highlight">Ja – vollständige interaktive Karte</td>
+              <td class="muted">Ja</td>
+              <td class="muted">Ja, seit iOS 26</td>
+              <td class="highlight">Ja, nach Kategorie filterbar</td>
             </tr>
             <tr>
               <td>Kategorien</td>
-              <td class="muted">Eingeschränkt (Tags)</td>
+              <td class="muted">Tags</td>
               <td class="muted">—</td>
-              <td>100 Kategorien</td>
+              <td>Fertige Aktivitätskategorien</td>
             </tr>
             <tr>
-              <td>Filter &amp; Suche</td>
-              <td class="muted">Stark</td>
-              <td class="muted">Begrenzt</td>
-              <td>Nach Kategorie, Ort, Bewertung</td>
+              <td>Einträge wiederfinden</td>
+              <td class="muted">Suche und Filter</td>
+              <td class="muted">Suche, mehrere Journale</td>
+              <td>Nach Kategorie, auf Karte oder Liste</td>
             </tr>
             <tr>
               <td>Ende-zu-Ende-Verschlüsselung</td>
@@ -276,7 +288,7 @@
             </tr>
             <tr>
               <td>Abo erforderlich</td>
-              <td class="muted">Ja</td>
+              <td class="muted">Für mehr Funktionen</td>
               <td class="muted">Nein</td>
               <td class="highlight">Nein</td>
             </tr>
@@ -294,7 +306,7 @@
         <div class="winner-card">
           <h3>Du willst das Beste, plattformübergreifend?</h3>
           <div class="winner-app">Day One</div>
-          <p>Das ausgereifteste und vielseitigste Journal – wenn ~49 USD/Jahr für dich kein Problem sind.</p>
+          <p>Das ausgereifteste und vielseitigste Journal – wenn ein Abo für dich kein Problem ist.</p>
         </div>
         <div class="winner-card">
           <h3>Du willst es kostenlos und unkompliziert?</h3>
@@ -304,7 +316,7 @@
         <div class="winner-card" style="border-color:var(--coral);">
           <h3>Du willst dein Leben auf einer Karte sehen?</h3>
           <div class="winner-app">Remember</div>
-          <p>Privat, kein Abo, dein Leben nach Ort erkunden. Bis 100 Einträge kostenlos, danach einmalig 4,99 €.</p>
+          <p>Privat, kein Abo, dein Leben nach Ort erkunden. Bis 100 Einträge kostenlos, danach einmal zahlen.</p>
         </div>
       </div>
       <p style="margin-top:1.5rem;font-size:0.95rem;color:var(--muted);">Wenn „erkunden, wo das Leben stattgefunden hat" genau das Richtige klingt, ist Remember einen Blick wert.</p>
@@ -318,7 +330,7 @@
       <div class="faq-grid">
         <details>
           <summary>Ist Day One oder Apple Journal besser?</summary>
-          <p>Day One ist leistungsstärker und plattformübergreifend, erfordert aber ein Jahresabo. Apple Journal ist kostenlos und einfach, aber sehr minimalistisch. Die Wahl hängt davon ab, ob du Tiefe oder reibungslose Einfachheit bevorzugst.</p>
+          <p>Day One ist leistungsstärker und plattformübergreifend, erfordert für alle Funktionen aber ein Abo. Apple Journal ist kostenlos und einfach, aber sehr minimalistisch. Die Wahl hängt davon ab, ob du Tiefe oder reibungslose Einfachheit bevorzugst.</p>
         </details>
         <details>
           <summary>Kann ich von Day One zu Apple Journal wechseln?</summary>
@@ -326,12 +338,25 @@
         </details>
         <details>
           <summary>Gibt es eine Tagebuch-App mit einer Karte?</summary>
-          <p>Ja – Remember pinnt jeden Eintrag auf eine interaktive Karte, was weder Day One noch Apple Journal als Kernfunktion bieten. So kannst du dein Leben nach Orten erkunden, nicht nur nach Datum.</p>
+          <p>Ja, und auch Day One und Apple Journal (seit iOS 26) haben eine Karte. Der Unterschied bei Remember: Die Karte lässt sich nach dem filtern, was du gemacht hast, etwa Wanderungen, Konzerte oder Restaurants.</p>
         </details>
         <details>
           <summary>Welche App ist die beste, wenn ich Abos vermeide?</summary>
-          <p>Apple Journal (kostenlos) oder Remember (einmalig 4,99 €). Day One erfordert für alle Funktionen ein Abo.</p>
+          <p>Apple Journal (kostenlos) oder Remember (einmal zahlen). Day One erfordert für alle Funktionen ein Abo.</p>
         </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED -->
+  <section class="related">
+    <div class="related-in">
+      <h2>Das passt auch dazu</h2>
+      <div class="related-grid">
+        <a href="/de/"><strong>Was Remember kann</strong>Fototagebuch, Aktivitäten und Karte in einer App.</a>
+        <a href="/de/journal/tagebuch-app-ohne-abo/"><strong>Day One Alternative</strong>Tagebuch ohne Abo.</a>
+        <a href="/de/apple-journal-alternative/"><strong>Apple Journal Alternative</strong>Kategorien, Sterne und Karte für jeden Eintrag.</a>
+        <a href="/de/journal/papier-vs-digitales-tagebuch/"><strong>Papier oder digital?</strong>Artikel aus Remember-Wissen.</a>
       </div>
     </div>
   </section>
@@ -339,9 +364,9 @@
   <section class="cta-section">
     <div class="section-inner">
       <h2>Remember kostenlos im App Store laden →</h2>
-      <p>Entwickelt in den bayerischen Alpen. Keine Werbung, kein Konto, kein Abo.</p>
+      <p>Entwickelt in München. Keine Werbung, kein Konto, kein Abo.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?ct=dayone_vs_apple_de" target="_blank" rel="noopener">Im App Store laden – kostenlos</a>
-      <p class="cta-trust">Bis 100 Einträge kostenlos · 4,99 € einmalig für unbegrenzte Einträge · iOS 17+</p>
+      <p class="cta-trust">Bis 100 Einträge kostenlos · einmal zahlen für unbegrenzte Einträge · iOS 17+</p>
     </div>
   </section>
 
@@ -350,7 +375,7 @@
       <a class="footer-logo" href="/de/">Remember – Life Journal</a>
       <div class="footer-links">
         <a href="/de/">Startseite</a>
-        <a href="/de/journal/day-one-alternative/">Day One Alternative</a>
+        <a href="/de/journal/tagebuch-app-ohne-abo/">Day One Alternative</a>
         <a href="/de/apple-journal-alternative/">Apple Journal Alternative</a>
         <a href="/de/mapstr-alternative/">Mapstr Alternative</a>
         <a href="/de/reisetagebuch/">Reisetagebuch</a>
@@ -359,7 +384,7 @@
         <a href="/datenschutz.html">Datenschutz</a>
         <a href="/day-one-vs-apple-journal/">English version</a>
       </div>
-      <div class="footer-copy">© 2026 RememberApps Studio · Made in Bavaria 🏔️</div>
+      <div class="footer-copy">© 2026 RememberApps Studio · Made in Munich</div>
     </div>
   </footer>
 
