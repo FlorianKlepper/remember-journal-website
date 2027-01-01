@@ -56,6 +56,10 @@
   }
   </script>
 
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"MobileApplication","name":"Remember – Life Journal","operatingSystem":"iOS 17+","applicationCategory":"LifestyleApplication","url":"https://remember-journal.com/de/","downloadUrl":"https://apps.apple.com/app/id6762295068","description":"Remember ist ein privates Tagebuch fürs iPhone: Du schreibst auf, was du erlebt hast, und siehst auf der Karte, wo es passiert ist."}
+  </script>
+
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BPRG8Y8J81"></script>
   <script>
@@ -72,481 +76,81 @@
   </script>
 
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --blue: #2563eb; --blue-dark: #1d4ed8;
-      --blue-light: #eff6ff; --blue-mid: #dbeafe;
-      --orange: #f97316; --orange-dark: #ea580c;
-      --green: #059669; --green-light: #ecfdf5;
-      --text: #1f2937; --text-light: #374151;
-      --muted: #6b7280; --border: #e5e7eb;
-      --bg: #ffffff; --section-bg: #fafafa;
-    }
-    html { scroll-behavior: smooth; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif; color: var(--text); background: var(--bg); font-size: 17px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
-
-    nav { position: sticky; top: 0; z-index: 200; background: rgba(255,255,255,0.95); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); }
-    .nav-inner { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; height: 64px; display: flex; align-items: center; gap: 1.5rem; }
-    .nav-logo { font-size: 1.05rem; font-weight: 800; color: var(--blue); text-decoration: none; white-space: nowrap; letter-spacing: -0.02em; flex-shrink: 0; }
-    .nav-logo span { color: var(--orange); }
-    .nav-links { display: none; list-style: none; gap: 0.1rem; flex: 1; }
-    @media (min-width: 768px) { .nav-links { display: flex; } }
-    .nav-links a { display: block; padding: 0.45rem 0.75rem; font-size: 0.88rem; font-weight: 500; color: var(--text); text-decoration: none; border-radius: 8px; transition: background 0.15s, color 0.15s; }
-    .nav-links a:hover { background: var(--blue-light); color: var(--blue); }
-    .nav-right { display: flex; align-items: center; gap: 0.6rem; margin-left: auto; flex-shrink: 0; }
-    .nav-lang { font-size: 0.8rem; color: var(--muted); text-decoration: none; padding: 0.3rem 0.5rem; border-radius: 6px; transition: color 0.15s; }
-    .nav-lang:hover { color: var(--blue); }
-    .nav-lang.active { color: var(--blue); font-weight: 600; }
-    .nav-cta { background: transparent; color: var(--muted); text-decoration: none; padding: 0.45rem 0.9rem; border-radius: 22px; font-size: 0.8rem; font-weight: 600; border: 1px solid var(--border); transition: color 0.2s, border-color 0.2s; white-space: nowrap; min-height: 44px; display: flex; align-items: center; }
-    .nav-cta:hover { color: var(--text); border-color: var(--text); }
-    .nav-hamburger { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; background: none; border: none; cursor: pointer; padding: 0.5rem; border-radius: 8px; min-width: 44px; min-height: 44px; }
-    @media (min-width: 768px) { .nav-hamburger { display: none; } }
-    .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--text); border-radius: 2px; transition: transform 0.25s, opacity 0.25s; }
-    .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-    .nav-hamburger.open span:nth-child(2) { opacity: 0; }
-    .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
-    .nav-mobile { display: none; padding: 1rem 1.5rem 1.5rem; border-top: 1px solid var(--border); background: #fff; }
-    .nav-mobile.open { display: block; }
-    .nav-mobile a { display: block; padding: 0.8rem 0; font-size: 1rem; font-weight: 500; color: var(--text); text-decoration: none; border-bottom: 1px solid var(--border); }
-    .nav-mobile a:last-child { border-bottom: none; }
-    .nav-mobile a:hover { color: var(--blue); }
-
-    .hero { padding: 6rem 1.5rem 5rem; background: #fff; text-align: center; border-bottom: 1px solid var(--border); }
-    .hero-inner { max-width: 680px; margin: 0 auto; }
-    .hero-eyebrow { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1.75rem; }
-    .hero h1 { font-size: clamp(2.4rem, 8vw, 4.6rem); font-weight: 900; line-height: 1.0; letter-spacing: -0.045em; margin-bottom: 1.5rem; }
-    .hero h1 em { color: var(--blue); font-style: normal; }
-    .hero-tagline {
-      font-size: clamp(1.3rem, 4vw, 2rem);
-      font-weight: 700; color: var(--text);
-      letter-spacing: -0.02em; margin-bottom: 1rem; line-height: 1.3;
-    }
-    .hero-intro { font-size: clamp(1.05rem, 2.5vw, 1.2rem); color: var(--text-light); max-width: 560px; margin: 0 auto 1.25rem; line-height: 1.8; }
-    .hero-personal { font-size: 1rem; color: var(--muted); max-width: 500px; margin: 0 auto 2.5rem; line-height: 1.8; font-style: italic; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; align-items: center; }
-    .btn-primary { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--blue); color: #fff; text-decoration: none; padding: 0.85rem 1.9rem; border-radius: 12px; font-size: 0.95rem; font-weight: 700; transition: background 0.2s, transform 0.15s; box-shadow: 0 4px 14px rgba(37,99,235,0.25); min-height: 48px; }
-    .btn-primary:hover { background: var(--blue-dark); transform: translateY(-2px); }
-    .btn-app-link { font-size: 0.88rem; color: var(--muted); text-decoration: none; padding: 0.5rem 0.25rem; border-bottom: 1px solid var(--border); transition: color 0.15s, border-color 0.15s; }
-    .btn-app-link:hover { color: var(--text); border-color: var(--text); }
-
-    section { padding: 5rem 1.5rem; }
-    .section-inner { max-width: 1100px; margin: 0 auto; }
-    .section-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.75rem; }
-    h2.section-title { font-size: clamp(1.7rem, 4vw, 2.5rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 1rem; }
-    h2.section-title em { color: var(--blue); font-style: normal; }
-    .section-sub { font-size: 1.05rem; color: var(--text-light); max-width: 620px; margin-bottom: 3rem; line-height: 1.8; }
-
-    .topics-section { background: var(--section-bg); }
-    .topics-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
-    @media (min-width: 640px) { .topics-grid { grid-template-columns: 1fr 1fr; } }
-    @media (min-width: 960px) { .topics-grid { grid-template-columns: 1fr 1fr 1fr; } }
-    .topic-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 2.2rem 2rem; display: flex; flex-direction: column; transition: box-shadow 0.2s, transform 0.2s; position: relative; overflow: hidden; }
-    .topic-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--blue); }
-    .topic-card.card-places::before { background: var(--orange); }
-    .topic-card.card-activities::before { background: var(--green); }
-    .topic-card:hover { box-shadow: 0 12px 36px rgba(0,0,0,0.07); transform: translateY(-3px); }
-    .topic-icon { font-size: 2rem; margin-bottom: 1.25rem; display: block; }
-    .topic-card h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.02em; }
-    .topic-card p { font-size: 0.97rem; color: var(--text-light); line-height: 1.75; flex: 1; margin-bottom: 1.75rem; }
-    .topic-link { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.9rem; font-weight: 700; color: var(--blue); text-decoration: none; transition: gap 0.15s; }
-    .topic-card.card-places .topic-link { color: var(--orange); }
-    .topic-card.card-activities .topic-link { color: var(--green); }
-    .topic-link:hover { gap: 0.55rem; }
-
-    .why-section { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
-    .why-inner { max-width: 680px; margin: 0 auto; }
-    .why-inner p { font-size: 1.1rem; color: var(--text-light); line-height: 1.9; margin-bottom: 1.4rem; }
-    .why-inner p:last-child { margin-bottom: 0; }
-    .why-inner p strong { color: var(--text); font-weight: 700; }
-
-    .science-section { background: var(--section-bg); }
-    .science-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
-    @media (min-width: 640px) { .science-grid { grid-template-columns: 1fr 1fr; } }
-    @media (min-width: 900px) { .science-grid { grid-template-columns: 1fr 1fr 1fr; } }
-    .science-card { background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 1.75rem 1.6rem; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 0.75rem; transition: box-shadow 0.2s, transform 0.2s; }
-    .science-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.06); transform: translateY(-2px); }
-    .science-tag { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--blue); }
-    .science-card h3 { font-size: 1rem; font-weight: 700; line-height: 1.4; }
-    .science-card p { font-size: 0.9rem; color: var(--muted); line-height: 1.7; flex: 1; }
-    .science-link { font-size: 0.85rem; font-weight: 600; color: var(--blue); display: inline-flex; align-items: center; gap: 0.25rem; }
-
-    .hub-section { background: #fff; }
-    .articles-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-bottom: 2.5rem; }
-    @media (min-width: 640px) { .articles-grid { grid-template-columns: 1fr 1fr; } }
-    @media (min-width: 900px) { .articles-grid { grid-template-columns: 1fr 1fr 1fr; } }
-    .article-card { background: var(--section-bg); border: 1px solid var(--border); border-radius: 16px; padding: 1.6rem; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 0.65rem; transition: box-shadow 0.2s, transform 0.2s; }
-    .article-card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.06); transform: translateY(-2px); }
-    .article-hub { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
-    .article-hub.hub-places { color: var(--orange); }
-    .article-hub.hub-activities { color: var(--green); }
-    .article-card h3 { font-size: 0.97rem; font-weight: 700; line-height: 1.4; }
-    .article-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.65; flex: 1; }
-    .article-link { font-size: 0.83rem; font-weight: 600; color: var(--blue); display: inline-flex; align-items: center; gap: 0.2rem; }
-    .hub-cta-row { text-align: center; }
-    .btn-outline { display: inline-flex; align-items: center; gap: 0.4rem; border: 1.5px solid var(--border); color: var(--text); text-decoration: none; padding: 0.75rem 1.6rem; border-radius: 12px; font-size: 0.9rem; font-weight: 600; transition: background 0.2s, border-color 0.2s, transform 0.15s; min-height: 48px; }
-    .btn-outline:hover { background: var(--section-bg); border-color: var(--text); transform: translateY(-1px); }
-
-    .app-section { background: var(--section-bg); border-top: 1px solid var(--border); }
-    .app-ps-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.5rem; }
-    .app-inner { display: flex; flex-direction: column; gap: 3rem; align-items: center; }
-    @media (min-width: 860px) { .app-inner { flex-direction: row; gap: 5rem; align-items: center; } }
-    .app-text { flex: 1; }
-    .app-text h2 { font-size: clamp(1.5rem, 3.5vw, 2.1rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 1rem; }
-    .app-desc { font-size: 1rem; color: var(--text-light); line-height: 1.8; margin-bottom: 1.5rem; max-width: 480px; }
-    .app-pricing { margin-bottom: 1.75rem; }
-    .price-row { display: flex; align-items: center; gap: 0.65rem; margin-bottom: 0.35rem; font-size: 0.92rem; }
-    .price-row:last-child { margin-bottom: 0; }
-    .price-label { color: var(--muted); min-width: 80px; }
-    .price-value { font-weight: 600; }
-    .app-proof { font-size: 0.82rem; color: var(--muted); margin-top: 0.85rem; line-height: 1.6; }
-    .price-badge { background: var(--blue-light); color: var(--blue); font-size: 0.7rem; font-weight: 700; padding: 0.15rem 0.5rem; border-radius: 20px; text-transform: uppercase; letter-spacing: 0.04em; }
-    .app-store-btn { display: inline-flex; align-items: center; gap: 0.75rem; background: #000; color: #fff; text-decoration: none; padding: 0.8rem 1.4rem; border-radius: 12px; font-size: 0.85rem; font-weight: 600; transition: background 0.2s, transform 0.15s; min-height: 48px; }
-    .app-store-btn:hover { background: #222; transform: translateY(-2px); }
-    .app-store-icon { font-size: 1.4rem; line-height: 1; }
-    .app-store-text { display: flex; flex-direction: column; line-height: 1.2; }
-    .app-store-text small { font-size: 0.68rem; opacity: 0.65; font-weight: 400; }
-    .app-visual { flex-shrink: 0; width: 200px; }
-    @media (min-width: 860px) { .app-visual { width: 230px; } }
-    .iphone-frame { position: relative; border-radius: 36px; border: 3px solid #1a1a1a; box-shadow: inset 0 0 0 2px #2a2a2a, 0 20px 48px rgba(0,0,0,0.15); background: #000; overflow: hidden; }
-    .iphone-notch { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); width: 68px; height: 18px; background: #000; border-radius: 10px; z-index: 10; }
-    .iphone-frame img { display: block; width: 100%; aspect-ratio: 9/19.5; object-fit: cover; border-radius: 33px; }
-
-    .about-section { background: #fff; border-top: 1px solid var(--border); }
-    .about-inner { max-width: 680px; margin: 0 auto; }
-    .about-inner p { font-size: 1.05rem; color: var(--text-light); line-height: 1.9; margin-bottom: 1.3rem; }
-    .about-inner p:last-child { margin-bottom: 0; }
-    .about-sig { display: flex; align-items: center; gap: 1rem; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
-    .about-sig-avatar { width: 44px; height: 44px; background: var(--blue-mid); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
-    .about-sig-name { font-weight: 700; font-size: 0.92rem; }
-    .about-sig-role { font-size: 0.82rem; color: var(--muted); }
-    .about-link { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--blue); font-weight: 600; text-decoration: none; font-size: 0.92rem; transition: gap 0.15s; margin-top: 1.5rem; }
-    .about-link:hover { gap: 0.55rem; }
-
-    footer { background: #111827; color: rgba(255,255,255,0.55); padding: 3rem 1.5rem 2.5rem; }
-    .footer-inner { max-width: 1100px; margin: 0 auto; }
-    .footer-top { display: flex; flex-direction: column; gap: 2.5rem; margin-bottom: 2.5rem; }
-    @media (min-width: 640px) { .footer-top { flex-direction: row; justify-content: space-between; align-items: flex-start; } }
-    .footer-brand { flex-shrink: 0; }
-    .footer-logo { font-size: 1.05rem; font-weight: 800; color: #fff; text-decoration: none; letter-spacing: -0.02em; }
-    .footer-logo span { color: var(--orange); }
-    .footer-tagline { font-size: 0.83rem; margin-top: 0.4rem; }
-    .footer-nav-groups { display: flex; flex-wrap: wrap; gap: 2.5rem; }
-    .footer-nav-group h4 { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: rgba(255,255,255,0.28); margin-bottom: 0.75rem; }
-    .footer-nav-group a { display: block; color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.85rem; margin-bottom: 0.5rem; transition: color 0.15s; }
-    .footer-nav-group a:hover { color: #fff; }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.75rem; display: flex; flex-direction: column; gap: 0.75rem; align-items: center; text-align: center; font-size: 0.8rem; }
-    @media (min-width: 640px) { .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; } }
-    .footer-social { display: flex; gap: 1.25rem; }
-    .footer-social a { color: rgba(255,255,255,0.4); text-decoration: none; font-size: 0.83rem; transition: color 0.15s; }
-    .footer-social a:hover { color: #fff; }
-
-    :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:light;background:#fff;color:#1d1917;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:ui-serif,"New York",Georgia,"Times New Roman",serif;line-height:1.08;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px)}h2{font-size:clamp(29px,3.6vw,44px)}p{margin:0;max-width:34em}img{max-width:100%;height:auto;display:block}a{color:inherit}
+.w{max-width:1160px;margin:auto;padding-inline:20px}
+header{position:sticky;top:0;z-index:5;background:#cb4327;color:#fff}header .w{display:flex;align-items:center;gap:clamp(12px,2vw,26px);height:62px}
+header a{text-decoration:none;font-size:16px}.logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:18px;margin-right:auto}.logo img{width:34px;height:34px;flex:none;border-radius:8px}
+.get{background:#fff;color:#1d1917;font-weight:650;border-radius:99px;padding:0 16px;height:44px;flex:none;display:flex;align-items:center;white-space:nowrap}
+.hero{background:#cb4327;color:#fff;overflow:hidden}.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero p{font-size:19px;margin-top:20px}.store{display:flex;gap:22px;align-items:center;margin-top:28px;flex-wrap:wrap}.badge img{height:58px;width:auto;border-radius:10px}
+.qr{display:flex;gap:14px;align-items:center;font-size:15px;line-height:1.35;max-width:250px}.qr svg{width:92px;height:92px;border-radius:8px;flex:none}
+.proof{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15.5px}.proof li{padding-left:20px;position:relative}.proof li::before{content:"";position:absolute;left:0;top:.42em;width:10px;height:5px;border:solid;border-width:0 0 2px 2px;rotate:-45deg}
+.hero .ph{margin-top:44px;height:600px;width:390px;max-width:100%;justify-self:center}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.row+.row{border-top:1px solid #eadfd9}.row>div:first-child{padding-block:70px}.row p{margin:18px 0}.row .ph{height:520px;width:350px;max-width:100%;margin:60px auto 0;overflow:hidden;align-self:end}
+.row:nth-child(even) .ph{order:-1}.more{color:#b53a20;font-weight:600;text-underline-offset:4px}
+.facts{background:#fbe9e2;padding-block:76px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:34px}h3{margin:0 0 6px;font-size:20px;line-height:1.25}
+.claims{padding-block:80px}.claims p{margin-top:12px}.cl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:60px;margin-top:26px}.cl a{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #e3d6cf;text-decoration:none}.cl b{display:block;font-size:19px}.cl span{color:#655a55}.cl a::after{content:"→";color:#b53a20;font-size:20px}.cl a:hover b{text-decoration:underline}
+.faq{padding-bottom:80px;display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}details{border-bottom:1px solid #e3d6cf}summary{cursor:pointer;font-weight:650;font-size:18px;padding:14px 0}details p{padding-bottom:16px}
+.end{background:#cb4327;color:#fff;padding-block:72px}.end .w{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}.end .store{margin:0}
+.know{background:#1f3a4d;color:#fff;padding-block:72px}.know .w{display:grid;grid-template-columns:1fr 1fr;gap:60px}.know p{margin:16px 0 22px}.know ul{list-style:none;margin:0;padding:0}.know li a{display:block;padding:15px 0;border-bottom:1px solid #4b677a;text-decoration:none;font-size:19px}.kb{font-weight:650;text-underline-offset:4px}
+footer{padding-block:30px;font-size:15px}footer .w{display:flex;gap:8px 24px;flex-wrap:wrap}footer a{padding:6px 0}
+a:focus-visible,summary:focus-visible{outline:3px solid #1f6fd6;outline-offset:3px}
+@media(max-width:820px){header nav,.qr{display:none!important}.hero .w,.row,.faq,.know .w,.g3,.cl{grid-template-columns:minmax(0,1fr)}.hero .w{gap:0}.hero .w>div{padding-top:22px}.hero p{font-size:17px;margin-top:14px}.store{margin-top:20px}.proof{margin-top:18px;font-size:15px;gap:2px 16px}.hero .ph{margin-top:28px;width:310px;height:440px}.row{gap:0}.row>div:first-child{padding-block:48px 0}.row .ph,.row:nth-child(even) .ph{order:0;height:400px;width:290px;margin-top:30px}.facts,.claims,.end,.know{padding-block:52px}.faq{gap:16px;padding-bottom:52px}.g3{gap:24px}.know .w{gap:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+header nav{display:flex;gap:24px}
+.fg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-bottom:26px}.fg h3{font-size:15px;margin-bottom:4px}.fg a{display:block;text-decoration:none;padding:5px 0}.fg a:hover{text-decoration:underline}footer .fb{border-top:1px solid #e3d6cf;padding-top:16px}footer .fb span{margin-right:auto;padding:6px 0}
+@media(max-width:820px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
   </style>
 </head>
 <body>
-
-  <nav aria-label="Hauptnavigation">
-    <div class="nav-inner">
-      <a class="nav-logo" href="/" aria-label="Remember Your Life – Startseite">Remember<span>.</span></a>
-      <ul class="nav-links" role="list">
-        <li><a href="/de/journal/">Tagebuch</a></li>
-        <li><a href="/de/places/">Orte</a></li>
-        <li><a href="/de/activities/">Aktivitäten</a></li>
-        <li><a href="/de/blog/">Blog</a></li>
-      </ul>
-      <div class="nav-right">
-        <a href="/de/" class="nav-lang active" aria-label="Deutsche Version" aria-current="page">🇩🇪 DE</a>
-        <a href="/" class="nav-lang" aria-label="English version">🇬🇧 EN</a>
-        <a class="nav-cta" href="#app">Die App ↓</a>
-        <button class="nav-hamburger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu" id="hamburger-btn">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-    <div class="nav-mobile" id="mobile-menu" role="navigation" aria-label="Mobile Navigation">
-      <a href="/de/journal/">Tagebuch</a>
-      <a href="/de/places/">Orte</a>
-      <a href="/de/activities/">Aktivitäten</a>
-      <a href="/de/blog/">Blog</a>
-      <a href="#app">Die App</a>
-      <a href="/">🇬🇧 English</a>
-    </div>
-  </nav>
-
-  <main>
-
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-inner">
-        <p class="hero-eyebrow">Remember</p>
-        <h1 id="hero-heading">Schreib es auf. Sieh, wo es passiert ist.</h1>
-        <p class="hero-intro">Remember ist ein privates Tagebuch fürs iPhone: Du schreibst auf, was du erlebt hast, und siehst auf der Karte, wo es passiert ist.</p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="#topics">Die Themen entdecken →</a>
-          <a class="btn-primary" href="#app">Die App entdecken →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="topics-section" id="topics" aria-labelledby="topics-heading">
-      <div class="section-inner">
-        <div class="section-label">Drei Bereiche der Erkundung</div>
-        <h2 class="section-title" id="topics-heading">Wo Erinnerung lebt</h2>
-        <p class="section-sub">Tagebuch, Orte und Aktivitäten sind drei verschiedene Linsen auf dieselbe Frage: Wie halten wir das Leben fest, das wir gerade leben?</p>
-        <div class="topics-grid">
-
-          <article class="topic-card card-journal">
-            <span class="topic-icon" aria-hidden="true">📝</span>
-            <h3>Erinnern, was du geschrieben hast</h3>
-            <p>Methoden, Psychologie und die Praxis, sich selbst zu schreiben. Warum Worte auf Erlebnisse zu legen verändert, wie wir uns erinnern. Wie man eine Gewohnheit aufbaut, die bleibt.</p>
-            <a class="topic-link" href="/de/journal/">Tagebuch entdecken →</a>
-          </article>
-
-          <article class="topic-card card-places">
-            <span class="topic-icon" aria-hidden="true">📍</span>
-            <h3>Erinnern, wo du warst</h3>
-            <p>Räumliches Gedächtnis — warum wir uns Orte so lebhaft merken und wie man sie gezielt festhält. Die Restaurants, Wanderwege und Ecken von Städten, die uns geprägt haben.</p>
-            <a class="topic-link" href="/de/places/">Orte entdecken →</a>
-          </article>
-
-          <article class="topic-card card-activities">
-            <span class="topic-icon" aria-hidden="true">🏃</span>
-            <h3>Erinnern, was du getan hast</h3>
-            <p>Life-Logging — was wir getan haben, warum es zählt, wie man sinnvoll trackt. Jenseits von Schritten und Kalorien: die Wanderungen, Konzerte und Abendessen, die ein Leben ausmachen.</p>
-            <a class="topic-link" href="/de/activities/">Aktivitäten entdecken →</a>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section class="why-section" aria-labelledby="why-heading">
-      <div class="section-inner">
-        <div class="why-inner">
-          <div class="section-label">Warum über Erinnern nachdenken?</div>
-          <h2 class="section-title" id="why-heading">Erinnerung prägt,<br>wer wir sind</h2>
-          <p>Die Orte, an denen wir waren. Die Gedanken an einem Dienstagnachmittag im Oktober. Die Dinge, die wir getan haben, und die Dinge, die wir fast getan hätten. All das prägt uns — und fast alles davon verblasst.</p>
-          <p>Unser Gedächtnis ist ein unvollkommenes Archiv. <strong>Wir vergessen mehr, als wir behalten.</strong> Nicht nur Namen und Daten, sondern Texturen: wie sich ein Ort angefühlt hat, was wir in einem bestimmten Moment dachten, warum etwas damals so wichtig war.</p>
-          <p>Also habe ich angefangen zu erforschen, wie wir mehr davon festhalten können — durch Schreiben, Kartieren und Aufmerksamkeit. Diese Seite teilt, was ich dabei gelernt habe.</p>
-          <p>Manchmal ist es persönlich. Manchmal ist es in Psychologie und Neurowissenschaft verwurzelt. Immer kostenlos zu lesen.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="science-section" aria-labelledby="science-heading">
-      <div class="section-inner">
-        <div class="section-label">Verwurzelt in der Forschung</div>
-        <h2 class="section-title" id="science-heading">Die Wissenschaft des Erinnerns</h2>
-        <p class="section-sub">Gedächtnis ist nicht passiv. Es ist eine Fähigkeit — geformt durch Aufmerksamkeit, Enkodierung und Abruf. Was die Forschung dazu sagt.</p>
-        <div class="science-grid">
-
-          <a class="science-card" href="/de/science/wissenschaft-des-gedaechtnisses/">
-            <span class="science-tag">🧠 Neurowissenschaft</span>
-            <h3>Die Wissenschaft des Gedächtnisses — wie das Gehirn kodiert, speichert und vergisst</h3>
-            <p>Warum manche Erlebnisse sofort haften, während andere bis zum Morgen verschwinden. Was Gedächtniskonsolidierung wirklich bedeutet.</p>
-            <span class="science-link">Weiterlesen →</span>
-          </a>
-
-          <a class="science-card" href="/de/science/warum-tagebuch-schreiben-wirkt/">
-            <span class="science-tag">📝 Psychologie</span>
-            <h3>Warum Tagebuch schreiben wirkt — die Forschung hinter expressivem Schreiben</h3>
-            <p>James Pennebakers Studien zeigten, dass Schreiben über Erlebnisse Gedächtnis, Wohlbefinden und Klarheit verbessert. Was die Belege zeigen.</p>
-            <span class="science-link">Weiterlesen →</span>
-          </a>
-
-          <a class="science-card" href="/de/science/ortsgebundenes-gedaechtnis/">
-            <span class="science-tag">📍 Kognitionswissenschaft</span>
-            <h3>Räumliches Gedächtnis — warum Orte die liebsten Anker des Gehirns sind</h3>
-            <p>Die Methode der Loci ist 2.500 Jahre alt. Die moderne Neurowissenschaft erklärt warum: Der Hippocampus verknüpft Erinnerung fast automatisch mit Orten.</p>
-            <span class="science-link">Weiterlesen →</span>
-          </a>
-
-        </div>
-        <div class="hub-cta-row" style="margin-top:1.5rem;">
-          <a class="btn-outline" href="/de/science/">Wissenschaft erkunden →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="hub-section" id="knowledge-hub" aria-labelledby="hub-heading">
-      <div class="section-inner">
-        <div class="section-label">Aus dem Wissens-Hub</div>
-        <h2 class="section-title" id="hub-heading">Aktuelle Artikel</h2>
-        <p class="section-sub">Praktische Anleitungen und Reflexionen über Tagebuch, Orte und Aktivitäten.</p>
-        <div class="articles-grid">
-
-          <a class="article-card" href="/de/journal/digitales-tagebuch-anfangen/">
-            <span class="article-hub">📝 Tagebuch</span>
-            <h3>Wie man ein digitales Tagebuch anfängt — und dabei bleibt</h3>
-            <p>Die meisten Tagebuch-Gewohnheiten scheitern in der ersten Woche. Was die Apps dir nicht sagen — und was wirklich funktioniert.</p>
-            <span class="article-link">Weiterlesen →</span>
-          </a>
-
-          <a class="article-card" href="/de/places/jedes-restaurant-merken/">
-            <span class="article-hub hub-places">📍 Orte</span>
-            <h3>Jedes Restaurant merken — und die Lieblinge wiederfinden</h3>
-            <p>Du warst irgendwo unvergesslich essen. Sechs Monate später weißt du nicht mehr, wo. So löst du das Problem.</p>
-            <span class="article-link" style="color:var(--orange);">Weiterlesen →</span>
-          </a>
-
-          <a class="article-card" href="/de/activities/aktivitaeten-tracken-jenseits-fitness/">
-            <span class="article-hub hub-activities">🏃 Aktivitäten</span>
-            <h3>Aktivitäten tracken jenseits von Fitness: Warum Hobbys Daten verdienen</h3>
-            <p>Fitness-Apps tracken Schritte. Aber was ist mit dem Konzert, dem Buch, der Wanderung? Warum alles zählt.</p>
-            <span class="article-link" style="color:var(--green);">Weiterlesen →</span>
-          </a>
-
-        </div>
-        <div class="hub-cta-row">
-          <a class="btn-outline" href="/de/blog/">Alle Artikel entdecken →</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="app-section" id="app" aria-labelledby="app-heading">
-      <div class="section-inner">
-        <div class="app-inner">
-          <div class="app-text">
-            <p class="app-ps-label">Die App</p>
-            <h2 id="app-heading">Ein privates Tagebuch fürs iPhone</h2>
-            <p class="app-desc">Remember ist ein privates Tagebuch fürs iPhone. Du schreibst einen Eintrag mit Text und Foto, wählst eine Kategorie und speicherst den Ort, an dem es passiert ist. Später siehst du deine Einträge auf der Karte und in der Liste, unter „Mein Leben“ siehst du, was du erlebt hast. Es gibt kein Konto und keine Cloud: Deine Einträge bleiben auf deinem Gerät. Du startest kostenlos und schaltest einmal frei, ohne Abo.</p>
-            <a class="app-store-btn" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener" aria-label="Remember im App Store laden">
-              <span class="app-store-icon" aria-hidden="true"></span>
-              <span class="app-store-text">
-                <small>Laden im</small>
-                App Store
-              </span>
-            </a>
-            <p class="app-proof">Einmal zahlen · Lebenslang nutzbar · Kein Abo · Kein Konto · Deine Einträge bleiben auf deinem Gerät</p>
-          </div>
-          <div class="app-visual">
-            <div class="iphone-frame">
-              <div class="iphone-notch" aria-hidden="true"></div>
-              <img src="/images/screen-de-karte.jpg" alt="Remember Karte mit deinen Einträgen als Pins" loading="lazy">
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="about-section" aria-labelledby="about-heading">
-      <div class="section-inner">
-        <div class="about-inner">
-          <div class="section-label">Über dieses Projekt</div>
-          <h2 class="section-title" id="about-heading">Schritt für Schritt gebaut.<br><em>Mit Sorgfalt.</em></h2>
-          <p>Von Florian K. Kein Abo, kein Konto. Nur ein persönlicher Blick darauf, wie wir das Leben festhalten, das wir gerade leben.</p>
-          <p>Dieses Projekt begann mit einer Frage: Warum ist es so schwer, die schönen Dinge zu erinnern? Und es wurde zu einem Wissens-Hub, einer Recherche-Gewohnheit und schließlich zu einem Tagebuch fürs iPhone.</p>
-          <p>Wenn etwas davon nützlich ist — ein Artikel, eine Idee oder die App selbst — dann ist das mehr als genug.</p>
-          <div class="about-sig">
-            <div class="about-sig-avatar" aria-hidden="true">👨‍💻</div>
-            <div>
-              <div class="about-sig-name">Florian K.</div>
-              <div class="about-sig-role">München</div>
-            </div>
-          </div>
-          <a class="about-link" href="/de/about/">Mehr über dieses Projekt →</a>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a class="footer-logo" href="/">Remember<span>.</span></a>
-          <p class="footer-tagline">Tagebuch fürs iPhone</p>
-        </div>
-        <nav class="footer-nav-groups" aria-label="Footer-Navigation">
-          <div class="footer-nav-group">
-            <h4>Themen</h4>
-            <a href="/de/journal/">Tagebuch</a>
-            <a href="/de/places/">Orte</a>
-            <a href="/de/activities/">Aktivitäten</a>
-            <a href="/de/blog/">Blog</a>
-          </div>
-          <div class="footer-nav-group">
-            <h4>App</h4>
-            <a href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener">App Store</a>
-            <a href="/de/journal/tagebuch-app-ohne-abo/">Day One Alternative</a>
-            <a href="/de/apple-journal-alternative/">Apple-Journal-Alternative</a>
-            <a href="/de/journaling-app-with-a-map/">Tagebuch mit Karte</a>
-            <a href="/de/digital-journal-no-subscription/">Kein Abo</a>
-            <a href="/de/travel-journal/">Reisetagebuch</a>
-            <a href="/de/mapstr-alternative/">Mapstr Alternative</a>
-            <a href="/de/activities/activity-tracking-app/">Activity-Tracking-App</a>
-            <a href="/journaling-apps-vergleich.html">App-Vergleich</a>
-          </div>
-          <div class="footer-nav-group">
-            <h4>Projekt</h4>
-            <a href="/de/about/">Über uns</a>
-            <a href="/impressum.html">Impressum</a>
-            <a href="/datenschutz.html">Datenschutz</a>
-            <a href="mailto:support@remember-journal.com">Kontakt</a>
-          </div>
-          <div class="footer-nav-group">
-            <h4>Sprache</h4>
-            <a href="/de/">🇩🇪 Deutsch</a>
-            <a href="/">🇬🇧 English</a>
-          </div>
-        </nav>
-      </div>
-      <div class="footer-bottom">
-        <p>© 2026 RememberApps Studio</p>
-        <div class="footer-social">
-          <!-- PLACEHOLDER: Echte Social-Media URLs eintragen -->
-          <a href="https://twitter.com/rememberapps" target="_blank" rel="noopener">Twitter @rememberapps</a>
-          <a href="https://instagram.com/rememberapps" target="_blank" rel="noopener">Instagram @rememberapps</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <script>
-    const btn = document.getElementById('hamburger-btn');
-    const menu = document.getElementById('mobile-menu');
-    btn.addEventListener('click', () => {
-      const isOpen = menu.classList.toggle('open');
-      btn.classList.toggle('open', isOpen);
-      btn.setAttribute('aria-expanded', String(isOpen));
+<header><div class="w"><a class="logo" href="/de/"><img src="/apple-touch-icon.png" alt="" width="34" height="34">Remember</a><nav aria-label="Hauptnavigation"><a href="#journal">Tagebuch</a><a href="#activities">Aktivitäten</a><a href="#map">Karte</a><a href="/de/wissen/" data-path="explore">Wissen</a></nav><a href="/" lang="en">English</a><a class="get" href="https://apps.apple.com/app/id6762295068" data-pos="header">App laden</a></div></header>
+<main>
+<section class="hero"><div class="w"><div><h1>Schreib es auf. Sieh, wo es passiert ist.</h1><p>Remember ist ein privates Tagebuch fürs iPhone: Du schreibst auf, was du erlebt hast, und siehst auf der Karte, wo es passiert ist.</p><div class="store"><a class="badge" href="https://apps.apple.com/app/id6762295068" data-pos="hero"><img src="/images/badge-appstore-de.svg" alt="Laden im App Store" height="58"></a><div class="qr"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#1d1917" d="M2 2.5h7m2 0h1m5 0h6m1 0h7m-29 1h1m5 0h1m2 0h3m3 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m10 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m5 0h1m2 0h2m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h4m3 0h2m2 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h3m3 0h6m-21 1h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-23 1h4m3 0h2m1 0h2m1 0h1m2 0h2m1 0h4m1 0h1m2 0h1m-29 1h1m2 0h2m1 0h2m1 0h1m3 0h2m3 0h2m1 0h3m1 0h3m-28 1h3m1 0h2m2 0h2m2 0h3m5 0h3m3 0h2m-28 1h1m2 0h1m1 0h7m2 0h1m2 0h1m2 0h4m1 0h1m1 0h2m-29 1h1m1 0h1m2 0h1m2 0h1m2 0h2m3 0h6m-21 1h4m1 0h1m1 0h3m5 0h3m3 0h7m-29 1h1m2 0h3m1 0h1m2 0h2m1 0h1m3 0h1m2 0h1m2 0h1m1 0h1m1 0h1m-27 1h1m1 0h4m2 0h6m1 0h3m1 0h2m1 0h1m3 0h1m-27 1h1m1 0h1m5 0h3m2 0h1m2 0h1m2 0h1m1 0h2m1 0h1m2 0h1m-29 1h1m1 0h2m2 0h3m1 0h4m2 0h2m4 0h1m1 0h1m2 0h2m-24 1h1m2 0h2m1 0h3m3 0h2m1 0h4m3 0h2m-29 1h1m1 0h2m1 0h2m2 0h1m4 0h1m5 0h5m1 0h1m-19 1h4m1 0h1m5 0h2m3 0h1m1 0h3m-29 1h7m3 0h5m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h1m1 0h4m2 0h1m1 0h1m1 0h1m3 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m2 0h1m2 0h1m2 0h5m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m4 0h1m1 0h4m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h2m2 0h2m1 0h3m2 0h3m1 0h1m-29 1h1m5 0h1m2 0h6m1 0h2m1 0h3m5 0h1m-28 1h7m1 0h1m1 0h1m2 0h1m2 0h3m1 0h1m3 0h2m1 0h1"/></g></svg>
+<span>Am Computer? Scanne den Code mit der iPhone-Kamera.</span></div></div><ul class="proof"><li>Einmal zahlen</li><li>Lebenslang nutzbar</li><li>Kein Abo</li><li>Kein Konto</li><li>Deine Einträge bleiben auf deinem Gerät</li></ul></div><div class="ph"><img src="/images/home/de-liste.webp" alt="Die Tagebuch-Liste mit Fotos, Daten und Orten" width="640" height="1222" fetchpriority="high"></div></div></section>
+<section class="w">
+<div class="row" id="journal"><div><h2>Ein klassisches Tagebuch, mit deinen Fotos</h2><p>Schreib so viel oder so wenig du willst, füge ein Foto hinzu und bewerte den Moment. Deine Einträge stehen in einer Liste, der neueste zuerst.</p><a class="more" href="/de/digital-journal-no-subscription/" data-path="claim">So funktioniert Remember ohne Abo</a></div><div class="ph"><img src="/images/home/de-eintrag.webp" alt="Ein Eintrag mit Text, Bewertung, Foto und Ort" width="640" height="1222" loading="lazy"></div></div>
+<div class="row" id="activities"><div><h2>Was du gemacht hast, nicht nur was du gedacht hast</h2><p>Eine Wanderung, ein Konzert, ein Abendessen. Wähle eine Kategorie, und es gehört zu deinem Tagebuch. Filtere nach Kategorie und finde jede Wanderung wieder.</p><a class="more" href="/de/activities/activity-tracking-app/" data-path="claim">Aktivitäten festhalten, nicht nur Fitness</a></div><div class="ph"><img src="/images/home/de-kategorien.webp" alt="Kategorien wie Wandern, Museum und Restaurant" width="640" height="1222" loading="lazy"></div></div>
+<div class="row" id="map"><div><h2>Und wo es passiert ist, auf der Karte</h2><p>Speichere den Ort zum Eintrag. Später öffnest du die Karte und siehst deine Wanderungen, Cafés und Abende dort, wo sie waren.</p><a class="more" href="/de/journaling-app-with-a-map/" data-path="claim">Mehr zum Tagebuch mit Karte</a></div><div class="ph"><img src="/images/home/de-karte.webp" alt="Einträge als Pins auf der Karte" width="640" height="1222" loading="lazy"></div></div>
+</section>
+<section class="facts"><div class="w"><h2>Deins, und einmal bezahlt</h2><div class="g3"><div><h3>Kostenlos starten, einmal freischalten</h3><p>Probier es erst mit eigenen Einträgen. Danach zahlst du einmal und nutzt die App lebenslang, ohne Abo.</p></div><div><h3>Kein Konto, keine Cloud</h3><p>Du meldest dich nirgends an. App öffnen und schreiben.</p></div><div><h3>Auf deinem Gerät</h3><p>Deine Einträge bleiben auf deinem iPhone.</p></div></div></div></section>
+<section class="claims w"><h2>Was suchst du?</h2><p>Jede Seite beantwortet eine Frage ausführlich und führt zurück zur App.</p><div class="cl">
+<a href="/de/journal/tagebuch-app-ohne-abo/" data-path="claim"><div><b>Day One Alternative</b><span>Ein Tagebuch ohne Abo</span></div></a>
+<a href="/de/apple-journal-alternative/" data-path="claim"><div><b>Apple Journal Alternative</b><span>Was sich mit einer Karte ändert</span></div></a>
+<a href="/de/journaling-app-with-a-map/" data-path="claim"><div><b>Tagebuch mit Karte</b><span>Einträge dort sehen, wo sie waren</span></div></a>
+<a href="/de/activities/activity-tracking-app/" data-path="claim"><div><b>Aktivitäten festhalten</b><span>Fürs Leben, nicht nur für Fitness</span></div></a>
+<a href="/de/travel-journal/" data-path="claim"><div><b>Reisetagebuch</b><span>Deine Reisen, Ort für Ort</span></div></a>
+<a href="/de/digital-journal-no-subscription/" data-path="claim"><div><b>Ohne Abo</b><span>Einmal zahlen und behalten</span></div></a>
+<a href="/de/memory-keeping-app/" data-path="claim"><div><b>Erinnerungen bewahren</b><span>Auch die gewöhnlichen Tage</span></div></a>
+<a href="/de/mapstr-alternative/" data-path="claim"><div><b>Mapstr Alternative</b><span>Gespeicherte Orte mit Geschichte</span></div></a>
+</div></section>
+<section class="faq w"><h2>Fragen vor dem Laden</h2><div><details open><summary>Auf welchen Geräten läuft die App?</summary><p>Auf dem iPhone ab iOS 17. Eine Android-Version gibt es nicht.</p></details><details><summary>Was kostet sie?</summary><p>Du startest kostenlos und schaltest einmal frei, ohne Abo. Den Preis für dein Land zeigt der App Store.</p></details><details><summary>Brauche ich ein Konto?</summary><p>Nein. App laden und den ersten Eintrag schreiben.</p></details><details><summary>Tagebuch oder Karten-App?</summary><p>Zuerst ein Tagebuch. Die Karte ist eine zweite Ansicht auf das, was du geschrieben hast.</p></details></div></section>
+<section class="end"><div class="w"><h2>Schreib heute deinen ersten Eintrag.</h2><div class="store"><a class="badge" href="https://apps.apple.com/app/id6762295068" data-pos="bottom"><img src="/images/badge-appstore-de.svg" alt="Laden im App Store" height="58"></a><div class="qr"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 132" class="segno"><g transform="scale(4)"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#1d1917" d="M2 2.5h7m2 0h1m5 0h6m1 0h7m-29 1h1m5 0h1m2 0h3m3 0h1m2 0h1m1 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m10 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m5 0h1m2 0h2m1 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m1 0h1m1 0h1m2 0h1m3 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m1 0h4m3 0h2m2 0h1m2 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h3m3 0h6m-21 1h1m2 0h1m1 0h2m1 0h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h1m1 0h1m-23 1h4m3 0h2m1 0h2m1 0h1m2 0h2m1 0h4m1 0h1m2 0h1m-29 1h1m2 0h2m1 0h2m1 0h1m3 0h2m3 0h2m1 0h3m1 0h3m-28 1h3m1 0h2m2 0h2m2 0h3m5 0h3m3 0h2m-28 1h1m2 0h1m1 0h7m2 0h1m2 0h1m2 0h4m1 0h1m1 0h2m-29 1h1m1 0h1m2 0h1m2 0h1m2 0h2m3 0h6m-21 1h4m1 0h1m1 0h3m5 0h3m3 0h7m-29 1h1m2 0h3m1 0h1m2 0h2m1 0h1m3 0h1m2 0h1m2 0h1m1 0h1m1 0h1m-27 1h1m1 0h4m2 0h6m1 0h3m1 0h2m1 0h1m3 0h1m-27 1h1m1 0h1m5 0h3m2 0h1m2 0h1m2 0h1m1 0h2m1 0h1m2 0h1m-29 1h1m1 0h2m2 0h3m1 0h4m2 0h2m4 0h1m1 0h1m2 0h2m-24 1h1m2 0h2m1 0h3m3 0h2m1 0h4m3 0h2m-29 1h1m1 0h2m1 0h2m2 0h1m4 0h1m5 0h5m1 0h1m-19 1h4m1 0h1m5 0h2m3 0h1m1 0h3m-29 1h7m3 0h5m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m-28 1h1m5 0h1m1 0h1m1 0h4m2 0h1m1 0h1m1 0h1m3 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m2 0h1m2 0h1m2 0h5m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h3m1 0h2m4 0h1m1 0h4m-28 1h1m1 0h3m1 0h1m3 0h1m1 0h2m2 0h2m1 0h3m2 0h3m1 0h1m-29 1h1m5 0h1m2 0h6m1 0h2m1 0h3m5 0h1m-28 1h7m1 0h1m1 0h1m2 0h1m2 0h3m1 0h1m3 0h2m1 0h1"/></g></svg>
+<span>Am Computer? Scanne den Code mit der iPhone-Kamera.</span></div></div></div></section>
+<section class="know" id="knowledge"><div class="w"><div><h2>Du willst mehr übers Erinnern lesen?</h2><p>Warum wir Orte vergessen, warum Schreiben hilft und wie ein Tagebuch zur Gewohnheit wird. Artikel und Forschung, frei zu lesen.</p><a class="kb" href="/de/wissen/" data-path="explore">Zum Remember-Wissen</a></div><ul><li><a href="/de/science/wissenschaft-des-gedaechtnisses/" data-path="explore">Die Wissenschaft des Gedächtnisses</a></li><li><a href="/de/places/warum-wir-orte-vergessen/" data-path="explore">Warum wir Orte vergessen</a></li><li><a href="/de/journal/digitales-tagebuch-anfangen/" data-path="explore">Digitales Tagebuch anfangen</a></li></ul></div></section>
+</main>
+<footer><div class="w" style="display:block"><div class="fg"><div><h3>Themen</h3><a href="/de/wissen/">Remember-Wissen</a><a href="/de/journal/">Tagebuch</a><a href="/de/places/">Orte</a><a href="/de/activities/">Aktivitäten</a><a href="/de/science/">Wissenschaft</a><a href="/de/blog/">Alle Artikel</a></div><div><h3>Projekt</h3><a href="/de/about/">Über das Projekt</a><a href="mailto:support@remember-journal.com">Kontakt</a><a href="/journaling-apps-vergleich.html">App-Vergleich</a></div><div><h3>Sprache</h3><a href="/de/">Deutsch</a><a href="/">English</a></div><div><h3>Folgen</h3><a href="https://instagram.com/rememberapps">Instagram</a><a href="https://twitter.com/rememberapps">Twitter</a></div></div></div>
+<div class="w fb"><span>© 2026 RememberApps Studio</span><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></div></footer>
+<script>
+  window.addEventListener('load', function () {
+    if (!window.posthog) return;
+    document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function (a) {
+      a.addEventListener('click', function () { posthog.capture('appstore_click', { source: 'homepage', position: a.dataset.pos }); });
     });
-    menu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        menu.classList.remove('open');
-        btn.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-      });
+    document.querySelectorAll('a[data-path]').forEach(function (a) {
+      a.addEventListener('click', function () { posthog.capture('homepage_path', { path: a.dataset.path, target: a.getAttribute('href') }); });
     });
-
-    window.addEventListener('load', () => {
-      if (!window.posthog) return;
-
-      const exploreBtn = document.querySelector('.btn-primary[href="#topics"]');
-      if (exploreBtn) exploreBtn.addEventListener('click', () => {
-        posthog.capture('homepage_path', { path: 'explore' });
-      });
-
-      const appBtn = document.querySelector('.btn-primary[href="#app"]');
-      if (appBtn) appBtn.addEventListener('click', () => {
-        posthog.capture('homepage_path', { path: 'app' });
-      });
-
-      document.querySelectorAll('a[href*="apps.apple.com"]').forEach(link => {
-        link.addEventListener('click', () => {
-          posthog.capture('appstore_click', { source: 'homepage' });
-        });
-      });
-
-      const params = new URLSearchParams(window.location.search);
-      posthog.capture('page_view_detailed', {
-        language: 'de', page: window.location.pathname,
-        referrer: document.referrer || 'direct',
-        device: /Mobile|Android|iPhone/.test(navigator.userAgent) ? 'mobile' : 'desktop',
-        utm_source: params.get('utm_source') || 'none',
-        utm_campaign: params.get('utm_campaign') || 'homepage'
-      });
+    var params = new URLSearchParams(window.location.search);
+    posthog.capture('page_view_detailed', {
+      language: 'de', page: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      device: /Mobile|Android|iPhone/.test(navigator.userAgent) ? 'mobile' : 'desktop',
+      utm_source: params.get('utm_source') || 'none',
+      utm_campaign: params.get('utm_campaign') || 'homepage'
     });
-  </script>
-
+  });
+</script>
 </body>
 </html>
