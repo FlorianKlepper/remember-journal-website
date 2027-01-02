@@ -228,6 +228,9 @@
       table td:first-child, .compare-table td:first-child { white-space: normal; }
       table, .compare-table { table-layout: fixed; }
     }
+      .store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform 0.15s; }
+    .store-badge:hover { transform: translateY(-2px); }
+    .store-badge img { height: 56px; width: auto; max-width: 100%; display: block; }
   </style>
 </head>
 <body>
@@ -252,7 +255,7 @@
         <h1>A digital journal with <em>no subscription</em></h1>
         <p class="hero-sub">Somewhere along the way, keeping a diary became a monthly bill. Most well-known journaling apps are subscriptions now — you're effectively renting access to your own memories. Remember doesn't work that way.</p>
         <div class="hero-actions">
-          <a class="btn-primary" href="https://apps.apple.com/app/id6762295068?ct=no_sub_journal" target="_blank" rel="noopener">Try Remember Free on App Store</a>
+          <a class="store-badge" href="https://apps.apple.com/app/id6762295068?ct=no_sub_journal" target="_blank" rel="noopener"><img src="/images/badge-appstore-en.webp" alt="Download on the App Store" width="189" height="56"></a>
           <p class="hero-trust">Free up to 100 entries · Unlock unlimited with one payment · iOS 17+</p>
         </div>
       </div>
@@ -434,7 +437,7 @@
     <div class="section-inner">
       <h2>Try Remember free on the App Store</h2>
       <p>Made in Munich. No ads, no account, no subscription.</p>
-      <a class="btn-white" href="https://apps.apple.com/app/id6762295068?ct=no_sub_journal" target="_blank" rel="noopener">Download on App Store — Free</a>
+      <a class="store-badge" href="https://apps.apple.com/app/id6762295068?ct=no_sub_journal" target="_blank" rel="noopener"><img src="/images/badge-appstore-en.webp" alt="Download on the App Store" width="189" height="56"></a>
       <p class="cta-trust">Free to 100 entries · one payment for unlimited · iOS 17+</p>
     </div>
   </section>

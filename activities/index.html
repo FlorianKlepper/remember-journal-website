@@ -186,6 +186,10 @@
 
     :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 4px; }
     footer nav { position: static; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; }
+      .store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform 0.15s; }
+    .store-badge:hover { transform: translateY(-2px); }
+    .store-badge img { height: 56px; width: auto; max-width: 100%; display: block; }
+      @media (max-width: 479px) { .nav-inner { padding: 0 1rem; gap: 0.5rem; } .nav-right { gap: 0.2rem; } .nav-lang.active { display: none; } }
   </style>
 </head>
 <body>
@@ -359,10 +363,7 @@
         <h3>Remember – Life Journal</h3>
         <p>I built Remember because I couldn't find a life activity tracking app that captured what I actually do — not just workouts, but concerts, hikes, restaurant visits, books, quiet evenings at home.</p>
         <p>Every activity goes into a journal timeline and onto a map. One-time price, no subscription, no cloud account needed.</p>
-        <a class="app-mention-link" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener">
-          <span aria-hidden="true"></span>
-          Download on App Store
-        </a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener"><img src="/images/badge-appstore-en.webp" alt="Download on the App Store" width="189" height="56"></a>
       </div>
     </section>
 

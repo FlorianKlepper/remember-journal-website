@@ -175,6 +175,10 @@
 
     :focus-visible { outline: 3px solid var(--science); outline-offset: 3px; border-radius: 4px; }
     footer nav { position: static; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; }
+      .store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform 0.15s; }
+    .store-badge:hover { transform: translateY(-2px); }
+    .store-badge img { height: 56px; width: auto; max-width: 100%; display: block; }
+      @media (max-width: 479px) { .nav-inner { padding: 0 1rem; gap: 0.5rem; } .nav-right { gap: 0.2rem; } .nav-lang.active { display: none; } }
   </style>
 </head>
 <body>
@@ -260,10 +264,7 @@
       <div class="app-mention-inner">
         <h3>Ein Tool, das ich gebaut habe</h3>
         <p>Die Wissenschaft des Gedächtnisses ist eine Sache. Die Praxis eine andere. Remember ist die iOS-App, die ich gebaut habe, um diese Lücke zu schließen — kartenbasiertes Journaling, Orte und Aktivitäten in einer Stelle. Kein Abo, kein Account.</p>
-        <a class="app-mention-link" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener">
-          <span aria-hidden="true"></span>
-          Im App Store laden
-        </a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener"><img src="/images/badge-appstore-de.svg" alt="Laden im App Store" width="169" height="56"></a>
       </div>
     </section>
 

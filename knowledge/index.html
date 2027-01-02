@@ -390,6 +390,10 @@
     :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
       @media (max-width: 480px) { .nav-inner { gap: .5rem; padding: 0 1rem; } .nav-right { gap: .4rem; } .nav-cta { padding-inline: .7rem; } }
     footer nav { position: static; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; }
+      .store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform 0.15s; }
+    .store-badge:hover { transform: translateY(-2px); }
+    .store-badge img { height: 56px; width: auto; max-width: 100%; display: block; }
+      @media (max-width: 479px) { .nav-inner { padding: 0 1rem; gap: 0.5rem; } .nav-right { gap: 0.2rem; } .nav-lang.active { display: none; } }
   </style>
 </head>
 <body>
@@ -571,13 +575,7 @@
             <p class="app-ps-label">The app</p>
             <h2 id="app-heading">A private journal for iPhone</h2>
             <p class="app-desc">Remember is a private journal for iPhone. Write an entry with text and a photo, choose a category, and save the place it happened. Later you see your entries on a map and in a list, and under “My life” you see what you have experienced. There is no account and no cloud: your entries stay on your device. Start free and unlock once, no subscription.</p>
-            <a class="app-store-btn" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener" aria-label="Download Remember on the App Store">
-              <span class="app-store-icon" aria-hidden="true"></span>
-              <span class="app-store-text">
-                <small>Download on the</small>
-                App Store
-              </span>
-            </a>
+            <a class="store-badge" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener"><img src="/images/badge-appstore-en.webp" alt="Download on the App Store" width="189" height="56"></a>
             <p class="app-proof">One payment · Lifetime access · No subscription · No account · Your entries stay on your device</p>
           </div>
           <div class="app-visual">
