@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Remember — die kartenbasierte Reise-Tagebuch-App</title>
-  <meta name="description" content="Remember ist eine Reise-Tagebuch-App, die jeden Ort, jedes Restaurant und jeden Moment auf einer Karte festhält. Privat, offline-fähig, kein Abo. Einmalig €4,99.">
+  <meta name="description" content="Remember ist eine Reise-Tagebuch-App, die jeden Ort, jedes Restaurant und jeden Moment auf einer Karte festhält. Privat, offline-fähig, kein Abo. Einmal zahlen.">
 
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -17,7 +17,7 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Remember — die kartenbasierte Reise-Tagebuch-App">
-  <meta property="og:description" content="Jeden Ort, jedes Restaurant und jeden Moment auf einer Karte festhalten. Privat, offline-fähig, kein Abo. Einmalig €4,99.">
+  <meta property="og:description" content="Jeden Ort, jedes Restaurant und jeden Moment auf einer Karte festhalten. Privat, offline-fähig, kein Abo. Einmal zahlen.">
   <meta property="og:url" content="https://remember-journal.com/de/places/reise-tagebuch-app/">
   <meta property="og:image" content="https://remember-journal.com/images/screen-de-liste.jpg">
   <meta property="og:locale" content="de_DE">
@@ -37,10 +37,9 @@
     "description": "Eine kartenbasierte Reise-Tagebuch-App für iPhone. Jeden Ort, jedes Restaurant, jeden Trail und Moment mit GPS-Standort, Fotos und Notizen festhalten. Privat, offline-fähig, Einmalpreis, kein Abo.",
     "url": "https://remember-journal.com",
     "downloadUrl": "https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_travel_de",
-    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Bayern", "addressCountry": "DE" } },
+    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "München", "addressCountry": "DE" } },
     "offers": [
-      { "@type": "Offer", "name": "Kostenlos (bis 100 Einträge)", "price": "0", "priceCurrency": "EUR" },
-      { "@type": "Offer", "name": "Unbegrenzt (einmalig)", "price": "4.99", "priceCurrency": "EUR", "description": "Einmaliger Kauf, kein Abo, unbegrenzte Einträge dauerhaft" }
+      { "@type": "Offer", "name": "Kostenlos (bis 100 Einträge)", "price": "0", "priceCurrency": "EUR" }
     ]
   }
   </script>
@@ -54,17 +53,17 @@
       {
         "@type": "Question",
         "name": "Funktioniert Remember offline — auf Reisen ohne Signal?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Ja. Einträge erstellen, Notizen schreiben, Fotos hinzufügen, Kategorien setzen und GPS-Standorte aufzeichnen funktioniert vollständig offline. Die Kartenansicht benötigt eine Internetverbindung zum Laden der Kartenkacheln, GPS-Aufzeichnung funktioniert aber ohne Signal. Alles synchronisiert sich über iCloud, sobald wieder eine Verbindung besteht." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja. Einträge erstellen, Notizen schreiben, Fotos hinzufügen, Kategorien setzen und GPS-Standorte aufzeichnen funktioniert vollständig offline. Die Kartenansicht benötigt eine Internetverbindung zum Laden der Kartenkacheln, GPS-Aufzeichnung funktioniert aber ohne Signal." }
       },
       {
         "@type": "Question",
         "name": "Sind meine Reisedaten privat?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Ja. Alle Journal-Daten werden lokal auf dem iPhone gespeichert. Es gibt keinen Remember-Server, keine Werbung, kein Tracking und kein Konto, das erstellt werden muss. Die Synchronisierung erfolgt über Apple iCloud — gesteuert durch die eigenen iCloud-Einstellungen. Die App ist in München entwickelt und vollständig DSGVO-konform." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja. Alle Journal-Daten werden lokal auf dem iPhone gespeichert. Es gibt keinen Remember-Server, keine Werbung und kein Konto, das erstellt werden muss. Eine Synchronisation auf andere Geräte gibt es nicht. Die App ist in München entwickelt und vollständig DSGVO-konform." }
       },
       {
         "@type": "Question",
         "name": "Gibt es ein Abonnement?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember kostet einmalig €4,99 über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App auf einer ganzen Reise auszuprobieren. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine versteckten Gebühren." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember ist ein Einmalkauf über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App auf einer ganzen Reise auszuprobieren. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine versteckten Gebühren." }
       },
       {
         "@type": "Question",
@@ -227,6 +226,12 @@
     .footer-nav-group a:hover { color: #fff; }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; font-size: 0.8rem; text-align: center; }
     @media (min-width: 640px) { .footer-bottom { text-align: left; } }
+    footer nav { position: static; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -261,7 +266,7 @@
         <p class="hero-sub">Jedes Restaurant, jeder Trail und jede Stadt wird zu einem Eintrag — auf einer Karte und als Journal. Für Sie selbst, nicht für Follower. Privat, offline-fähig, kein Abo.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_travel_de" target="_blank" rel="noopener">Im App Store laden</a>
-          <p class="hero-trust">Kostenlos bis 100 Einträge · Unbegrenzt für einmalig €4,99 · iOS 17+</p>
+          <p class="hero-trust">Kostenlos bis 100 Einträge · Unbegrenzt mit einer Zahlung · iOS 17+</p>
         </div>
       </div>
       <div class="hero-phone">
@@ -293,12 +298,12 @@
         <div class="pain-card">
           <span class="pain-icon">🔒</span>
           <h3>Ihre Reisen gehören Ihnen</h3>
-          <p>Instagram ist ein öffentlicher Feed. Remember ist ein privates Reisetagebuch — keine Follower, keine Likes, kein Algorithmus. Alles bleibt auf dem Gerät und in iCloud. Entwickelt in München, vollständig DSGVO-konform, kein Konto nötig.</p>
+          <p>Instagram ist ein öffentlicher Feed. Remember ist ein privates Reisetagebuch — keine Follower, keine Likes, kein Algorithmus. Alles bleibt auf dem Gerät. Entwickelt in München, vollständig DSGVO-konform, kein Konto nötig.</p>
         </div>
         <div class="pain-card">
           <span class="pain-icon">💸</span>
           <h3>Kein Abo für eine persönliche App</h3>
-          <p>Ein Reisetagebuch sollte man besitzen, nicht mieten. Remember kostet einmalig €4,99. Keine monatlichen Gebühren, keine jährlichen Verlängerungen. Dauerhaft ohne weiteren Aufwand nutzbar.</p>
+          <p>Ein Reisetagebuch sollte man besitzen, nicht mieten. Remember ist ein Einmalkauf. Keine monatlichen Gebühren, keine jährlichen Verlängerungen. Dauerhaft ohne weiteren Aufwand nutzbar.</p>
         </div>
       </div>
     </div>
@@ -319,12 +324,12 @@
         <div class="feature-card">
           <div class="feature-icon">📖</div>
           <h3>Jeden Ort, jede Mahlzeit, jeden Moment</h3>
-          <p>Restaurants mit Notiz und Bewertung festhalten, Trails mit Bedingungen, Hotels, Aussichtspunkte, Museen, Märkte — alles, was es wert ist. Fotos hinzufügen, Datum setzen, aufschreiben was es besonders gemacht hat. 100 Kategorien für jede Art von Reiseerlebnis.</p>
+          <p>Restaurants mit Notiz und Bewertung festhalten, Trails mit Bedingungen, Hotels, Aussichtspunkte, Museen, Märkte — alles, was es wert ist. Fotos hinzufügen, Datum setzen, aufschreiben was es besonders gemacht hat. Kategorien für jede Art von Reiseerlebnis.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">✈️</div>
           <h3>Überall — mit oder ohne Signal</h3>
-          <p>Kein Signal? Kein Problem. Einträge erstellen, Notizen schreiben, Fotos hinzufügen und GPS-Standort aufzeichnen funktioniert vollständig offline. Praktisch auf abgelegenen Wanderungen, in schlechtem Empfang oder im Ausland ohne Datenroaming. Alles synchronisiert sich über iCloud bei Verbindung.</p>
+          <p>Kein Signal? Kein Problem. Einträge erstellen, Notizen schreiben, Fotos hinzufügen und GPS-Standort aufzeichnen funktioniert vollständig offline. Praktisch auf abgelegenen Wanderungen, in schlechtem Empfang oder im Ausland ohne Datenroaming.</p>
         </div>
       </div>
     </div>
@@ -347,13 +352,12 @@
           </thead>
           <tbody>
             <tr><td>Zweck</td><td>Mit anderen teilen</td><td class="col-remember">Für sich selbst behalten</td></tr>
-            <tr><td>Suche nach Ortsname</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Interaktive Karte aller Einträge</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>GPS-Standort je Eintrag</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Notizen + Bewertung je Ort</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Offline nutzbar</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Kein Konto nötig</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Daten privat (DSGVO)</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Interaktive Karte aller Einträge</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>GPS-Standort je Eintrag</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Notizen + Bewertung je Ort</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Offline nutzbar</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Kein Konto nötig</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Daten privat (DSGVO)</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>Kein Abo</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>Fotos je Eintrag</td><td><span class="yes">✓</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>Chronologische Timeline</td><td><span class="yes">✓</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
@@ -399,7 +403,7 @@
       <div class="section-label">Warum ich das gebaut habe</div>
       <h2 class="section-title">Ein Reisetagebuch aus eigener Notwendigkeit</h2>
       <div class="story-inner">
-        <p>Remember wird von einem Indie-Studio aus den bayerischen Alpen entwickelt. Ich reise regelmäßig innerhalb Deutschlands und Europas — Wochenendtrips in den Alpen, Städtereisen, längere Fahrten weiter weg. Irgendwann begannen die Fotos zu verschwimmen. Ich erinnerte mich an Reisen, aber nicht mehr, wo genau der Wanderweg begann, wie das Restaurant hieß, in welchem Ort dieser Aussichtspunkt war.</p>
+        <p>Remember wird von einem kleinen Studio in München entwickelt. Ich reise regelmäßig innerhalb Deutschlands und Europas — Wochenendtrips in den Alpen, Städtereisen, längere Fahrten weiter weg. Irgendwann begannen die Fotos zu verschwimmen. Ich erinnerte mich an Reisen, aber nicht mehr, wo genau der Wanderweg begann, wie das Restaurant hieß, in welchem Ort dieser Aussichtspunkt war.</p>
 
         <p>Die Fotorolle reichte nicht. Sie erfasste, was ich gesehen hatte — aber nicht wo, wann, mit wem oder warum es eine Rolle spielte. Ich probierte verschiedene Notizen-Apps und Journaling-Tools, aber nichts ließ mich meine Reisen so sehen, wie ich über sie nachdachte: räumlich. Ich wollte auf eine Karte schauen und überall sehen, wo ich gewesen war. In eine Stadt hineinzoomen und jeden Ort finden, den ich dort festgehalten hatte.</p>
 
@@ -410,7 +414,7 @@
         <div class="story-sig">
           <div>
             <div class="story-sig-name">RememberApps Studio</div>
-            <div class="story-sig-text">Indie-iOS-Entwickler · Bayerische Alpen 🏔️</div>
+            <div class="story-sig-text">München</div>
           </div>
         </div>
       </div>
@@ -427,17 +431,17 @@
 
         <details>
           <summary>Funktioniert Remember offline — auf Reisen ohne Signal?</summary>
-          <p>Ja. Einträge erstellen, Notizen schreiben, Fotos hinzufügen, Kategorien setzen und GPS-Standorte aufzeichnen funktioniert vollständig offline. Die Kartenansicht benötigt eine Internetverbindung zum Laden der Kartenkacheln, GPS-Aufzeichnung aber nicht. Alles synchronisiert sich über iCloud automatisch, sobald wieder eine Verbindung besteht. Praktisch auf abgelegenen Wanderungen, im Ausland oder überall, wo Datenroaming vermieden werden soll.</p>
+          <p>Ja. Einträge erstellen, Notizen schreiben, Fotos hinzufügen, Kategorien setzen und GPS-Standorte aufzeichnen funktioniert vollständig offline. Die Kartenansicht benötigt eine Internetverbindung zum Laden der Kartenkacheln, GPS-Aufzeichnung aber nicht. Praktisch auf abgelegenen Wanderungen, im Ausland oder überall, wo Datenroaming vermieden werden soll.</p>
         </details>
 
         <details>
           <summary>Sind meine Reisedaten privat?</summary>
-          <p>Ja, vollständig. Alle Journal-Daten werden lokal auf dem iPhone gespeichert. Es gibt keinen Remember-Server, keine Werbung, kein Tracking und keine Datenweitergabe an Dritte. Die Synchronisierung erfolgt über Apple iCloud — gesteuert durch die eigenen iPhone-Einstellungen. Die App ist in München entwickelt und vollständig DSGVO-konform. Es ist kein Konto erforderlich.</p>
+          <p>Ja, vollständig. Alle Journal-Daten werden lokal auf dem iPhone gespeichert. Es gibt keinen Remember-Server, keine Werbung und kein Konto. Eine Synchronisation auf andere Geräte gibt es nicht. Die App ist in München entwickelt und vollständig DSGVO-konform. Es ist kein Konto erforderlich.</p>
         </details>
 
         <details>
           <summary>Gibt es ein Abonnement?</summary>
-          <p>Nein. Remember kostet einmalig €4,99 über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App auf einer ganzen Reise auszuprobieren. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine In-App-Werbung. Dauerhaft ohne weiteren Aufwand nutzbar.</p>
+          <p>Nein. Remember ist ein Einmalkauf über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App auf einer ganzen Reise auszuprobieren. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine In-App-Werbung. Dauerhaft ohne weiteren Aufwand nutzbar.</p>
         </details>
 
         <details>
@@ -455,7 +459,7 @@
       <h2>Reisetagebuch starten — kostenlos</h2>
       <p>Remember herunterladen und Reisen auf der Karte festhalten. Kein Konto, kein Abo, keine Verpflichtung. Die ersten 100 Einträge sind kostenlos.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_travel_de" target="_blank" rel="noopener">Im App Store laden — Kostenlos</a>
-      <p class="cta-trust">Einmalig €4,99 für unbegrenzte Einträge. Kein Abo. iOS 17+.</p>
+      <p class="cta-trust">Einmal zahlen für unbegrenzte Einträge. Kein Abo. iOS 17+.</p>
     </div>
   </section>
 
@@ -493,7 +497,7 @@
         </nav>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 RememberApps Studio · Made in Bavaria 🏔️</p>
+        <p>© 2026 RememberApps Studio · Made in Munich</p>
       </div>
     </div>
   </footer>

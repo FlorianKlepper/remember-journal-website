@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Remember — the memory keeping app for your whole life</title>
-  <meta name="description" content="Remember is a memory keeping app that captures words, places and activities — as a journal and on a map. Private, offline-first, no subscription. One-time €4.99.">
+  <meta name="description" content="Remember is a memory keeping app that captures words, places and activities — as a journal and on a map. Private, offline-first, no subscription. One-time payment.">
 
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -38,10 +38,9 @@
     "description": "A memory keeping app for iPhone that combines journal, places and activities. Capture what you wrote, where you were and what you did — as a timeline and on an interactive map. Private, offline-first, one-time purchase, no subscription.",
     "url": "https://remember-journal.com",
     "downloadUrl": "https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_memory_en",
-    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Bavaria", "addressCountry": "DE" } },
+    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Munich", "addressCountry": "DE" } },
     "offers": [
-      { "@type": "Offer", "name": "Free (up to 100 entries)", "price": "0", "priceCurrency": "EUR" },
-      { "@type": "Offer", "name": "Unlimited (one-time)", "price": "4.99", "priceCurrency": "EUR", "description": "One-time purchase, no subscription, unlimited entries forever" }
+      { "@type": "Offer", "name": "Free (up to 100 entries)", "price": "0", "priceCurrency": "EUR" }
     ]
   }
   </script>
@@ -65,12 +64,12 @@
       {
         "@type": "Question",
         "name": "Is there a subscription?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Remember costs €4.99 once. The free version supports up to 100 entries — enough to try the full experience properly. One payment unlocks unlimited entries forever. No annual renewals, no price increases, no in-app advertising." }
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Remember is a one-time purchase. The free version supports up to 100 entries — enough to try the full experience properly. One payment unlocks unlimited entries forever. No annual renewals, no price increases, no in-app advertising." }
       },
       {
         "@type": "Question",
         "name": "Is my data private? Does it work offline?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes to both. All data is stored locally on your iPhone — there is no Remember server, no advertising, no third-party tracking, and no account required. You can create entries, write notes, add photos and record GPS coordinates entirely offline. The app is built in Munich, Germany, and is fully GDPR compliant. Sync is via Apple iCloud if you choose to enable it." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes to both. All data is stored locally on your iPhone — there is no Remember server, no advertising and no account required. You can create entries, write notes, add photos and record GPS coordinates entirely offline. The app is built in Munich, Germany, and is fully GDPR compliant. There is no sync to other devices." }
       }
     ]
   }
@@ -248,6 +247,19 @@
     .footer-nav-group a:hover { color: #fff; }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; font-size: 0.8rem; text-align: center; }
     @media (min-width: 640px) { .footer-bottom { text-align: left; } }
+    footer nav { position: static; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; }
+      .related { padding: 3.5rem 1.5rem; background: #faf7f5; }
+    .related-in { max-width: 1000px; margin: 0 auto; }
+    .related h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 1.25rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; }
+    .related-grid a { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .related-grid a:hover { border-color: #E8593C; }
+    .related-grid strong { display: block; color: #1a1a1a; font-size: 1.02rem; margin-bottom: 0.2rem; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -280,7 +292,7 @@
         <p class="hero-sub">Your memories are more than a camera roll — words, places, and the things you did, all in one place. As a journal, as a map, as a life you can look back at.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_memory_en" target="_blank" rel="noopener">Download on App Store</a>
-          <p class="hero-trust">Free up to 100 entries · Unlock unlimited for €4.99 once · iOS 17+</p>
+          <p class="hero-trust">Free up to 100 entries · Unlock unlimited with one payment · iOS 17+</p>
         </div>
       </div>
       <div class="hero-phone">
@@ -307,7 +319,7 @@
         <div class="pain-card">
           <span class="pain-icon">📝</span>
           <h3>Notes scattered everywhere</h3>
-          <p>Journal entries in one app. Restaurant names in another. Trip notes in a third. None of it connected to where you were when it happened. Remember brings it together: what you wrote, where you were, and what you were doing — in one searchable, map-linked record.</p>
+          <p>Journal entries in one app. Restaurant names in another. Trip notes in a third. None of it connected to where you were when it happened. Remember brings it together: what you wrote, where you were, and what you were doing — in one map-linked record.</p>
         </div>
         <div class="pain-card">
           <span class="pain-icon">🗺️</span>
@@ -317,7 +329,7 @@
         <div class="pain-card">
           <span class="pain-icon">🔒</span>
           <h3>Your memories are yours</h3>
-          <p>Social apps and cloud photo services store your data on their servers to serve their business model. Remember stores everything locally on your iPhone. No advertising, no tracking, no account required. Made in Munich, fully GDPR compliant.</p>
+          <p>Social apps and cloud photo services store your data on their servers to serve their business model. Remember stores everything locally on your iPhone. No advertising, no account required. Made in Munich, fully GDPR compliant.</p>
         </div>
       </div>
     </div>
@@ -333,7 +345,7 @@
         <div class="feature-card">
           <div class="feature-icon">📖</div>
           <h3>Three things in one</h3>
-          <p>Log a journal entry with your thoughts. Add a restaurant you want to remember. Track a hike, a concert, a book, a weekend trip. Each entry type lives in the same app, searchable together, connected by date and location. No switching between apps to piece together what happened when.</p>
+          <p>Log a journal entry with your thoughts. Add a restaurant you want to remember. Track a hike, a concert, a book, a weekend trip. Each entry type lives in the same app, connected by date and location. No switching between apps to piece together what happened when.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🗺️</div>
@@ -343,7 +355,7 @@
         <div class="feature-card">
           <div class="feature-icon">✈️</div>
           <h3>Private, offline, once</h3>
-          <p>All data lives on your iPhone. No Remember server, no account required, no behavioural tracking. Works entirely offline — create entries, write notes, capture GPS coordinates without a signal. One-time €4.99 unlocks unlimited entries. No subscription, no annual renewal, no surprise charges.</p>
+          <p>All data lives on your iPhone. No Remember server, no account required, no behavioural tracking. Works entirely offline — create entries, write notes, capture GPS coordinates without a signal. One-time payment unlocks unlimited entries. No subscription, no annual renewal, no surprise charges.</p>
         </div>
       </div>
     </div>
@@ -366,15 +378,14 @@
           </thead>
           <tbody>
             <tr><td>Primary format</td><td>Photo collages / albums</td><td class="col-remember">Written entries + optional photo</td></tr>
-            <tr><td>Words and notes per memory</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>GPS location per entry</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Interactive map of all entries</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Journal + places + activities</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>100 activity categories</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Full-text search across entries</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Works offline / no signal</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Data stored locally (GDPR)</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>No account required</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Words and notes per memory</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>GPS location per entry</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Interactive map of all entries</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Journal + places + activities</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Activity categories</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Works offline / no signal</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Data stored locally (GDPR)</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>No account required</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>No subscription</td><td>varies</td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>Photos per entry</td><td><span class="yes">✓</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
           </tbody>
@@ -419,17 +430,17 @@
       <div class="section-label">Why I built this</div>
       <h2 class="section-title">A memory keeping app built around the map I always wanted</h2>
       <div class="story-inner">
-        <p>Remember is built by an indie studio from the Bavarian Alps. For a few years I kept a journal, tracked places in a notes app, and occasionally logged activities elsewhere. The problem was that nothing talked to anything else. I'd remember visiting a city but lose the restaurant name. I'd have a journal entry from a trip but no record of where I actually went.</p>
+        <p>Remember is made by a small studio in Munich. For a few years I kept a journal, tracked places in a notes app, and occasionally logged activities elsewhere. The problem was that nothing talked to anything else. I'd remember visiting a city but lose the restaurant name. I'd have a journal entry from a trip but no record of where I actually went.</p>
 
         <p>What I wanted was one place for all of it — and I wanted to be able to see it on a map. Not because maps are a feature, but because my memory actually works spatially. When I look at a pin on a map, the memory attached to it comes back more fully than when I read a list entry.</p>
 
         <p>So I built Remember around that. The map view came first. Every journal entry, place, and activity gets a GPS location. You can zoom out and see years of your life as geography — every city, every trail, every place that mattered. Zoom in on anywhere and find every memory from there.</p>
 
-        <p>I also chose not to use a subscription. A memory keeping app is something personal — a record of your own life. It should be something you own, not rent. Remember costs €4.99 once. That's it.</p>
+        <p>I also chose not to use a subscription. A memory keeping app is something personal — a record of your own life. It should be something you own, not rent. Remember is a one-time purchase. That's it.</p>
 
         <div class="story-sig">
           <div class="story-sig-name">RememberApps Studio</div>
-          <div class="story-sig-text">Indie iOS Developer · Bavarian Alps 🏔️</div>
+          <div class="story-sig-text">Munich</div>
         </div>
       </div>
     </div>
@@ -455,12 +466,12 @@
 
         <details>
           <summary>Is there a subscription?</summary>
-          <p>No. Remember costs €4.99 once, paid through the App Store. The free version supports up to 100 entries — enough to try the full experience properly across weeks or months. One payment unlocks unlimited entries forever. No annual renewals, no price increases, no in-app advertising. If a major new version ever requires a new purchase, you'll know well in advance.</p>
+          <p>No. Remember is a one-time purchase, paid through the App Store. The free version supports up to 100 entries — enough to try the full experience properly across weeks or months. One payment unlocks unlimited entries forever. No annual renewals, no price increases, no in-app advertising. If a major new version ever requires a new purchase, you'll know well in advance.</p>
         </details>
 
         <details>
           <summary>Is my data private? Does it work offline?</summary>
-          <p>Yes to both. All data is stored locally on your iPhone — there is no Remember server, no advertising, no third-party data tracking, and no account required to use the app. You can create entries, write notes, add photos and record GPS coordinates entirely offline. Sync is via Apple iCloud if you choose to enable it. The app is built in Munich, Germany, and is fully GDPR compliant.</p>
+          <p>Yes to both. All data is stored locally on your iPhone — there is no Remember server, no advertising and no account required to use the app. You can create entries, write notes, add photos and record GPS coordinates entirely offline. There is no sync to other devices. The app is built in Munich, Germany, and is fully GDPR compliant.</p>
         </details>
 
       </div>
@@ -493,13 +504,26 @@
     </div>
   </section>
 
+  <!-- RELATED -->
+  <section class="related">
+    <div class="related-in">
+      <h2>Related pages</h2>
+      <div class="related-grid">
+        <a href="/"><strong>What Remember does</strong>Photo journal, activities and map in one app.</a>
+        <a href="/activities/activity-tracking-app/"><strong>Activity tracking</strong>For everything you do, not just workouts.</a>
+        <a href="/digital-journal-no-subscription/"><strong>No subscription</strong>Start free, unlock once.</a>
+        <a href="/science/science-of-memory/"><strong>How memory works</strong>Article from Remember knowledge.</a>
+      </div>
+    </div>
+  </section>
+
   <!-- FINAL CTA -->
   <section class="cta-section">
     <div class="section-inner">
       <h2>Start keeping memories — free</h2>
       <p>Download Remember and start building a record of your life — in words, on a map, in one place. No account, no subscription.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_memory_en" target="_blank" rel="noopener">Download on App Store — Free</a>
-      <p class="cta-trust">€4.99 once for unlimited entries. No subscription. iOS 17+.</p>
+      <p class="cta-trust">One payment for unlimited entries. No subscription. iOS 17+.</p>
     </div>
   </section>
 
@@ -539,7 +563,7 @@
         </nav>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 RememberApps Studio · Made in Bavaria 🏔️</p>
+        <p>© 2026 RememberApps Studio · Made in Munich</p>
       </div>
     </div>
   </footer>

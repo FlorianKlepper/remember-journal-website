@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Remember — die Activity-Tracking-App fürs Leben, nicht nur für Fitness</title>
-  <meta name="description" content="Konzerte, Wanderungen, Restaurants, Bücher — auf der Karte und als Journal. Remember: die Activity-Tracking-App fürs Leben. 4,99 € einmalig · iOS 17+.">
+  <meta name="description" content="Konzerte, Wanderungen, Restaurants, Bücher — auf der Karte und als Journal. Remember: die Activity-Tracking-App fürs Leben. Einmal zahlen · iOS 17+.">
 
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -18,13 +18,13 @@
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Remember — die Activity-Tracking-App fürs Leben, nicht nur für Fitness">
-  <meta property="og:description" content="Karte + Journal für Konzerte, Wanderungen, Restaurants, Bücher. 4,99 € einmalig, kein Abo. Entwickelt in München, DSGVO-konform.">
+  <meta property="og:description" content="Karte + Journal für Konzerte, Wanderungen, Restaurants, Bücher. Einmal zahlen, kein Abo. Entwickelt in München, DSGVO-konform.">
   <meta property="og:url" content="https://remember-journal.com/de/activities/activity-tracking-app/">
   <meta property="og:image" content="https://remember-journal.com/images/screen-de-liste.jpg">
   <meta property="og:locale" content="de_DE">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Remember — Activity-Tracking-App fürs Leben, nicht für Fitness">
-  <meta name="twitter:description" content="Karte + Journal für Konzerte, Wanderungen, Restaurants, Bücher. 4,99 € einmalig. Kein Abo.">
+  <meta name="twitter:description" content="Karte + Journal für Konzerte, Wanderungen, Restaurants, Bücher. Einmal zahlen. Kein Abo.">
   <meta name="twitter:image" content="https://remember-journal.com/images/screen-de-liste.jpg">
 
   <!-- Schema.org: SoftwareApplication -->
@@ -38,10 +38,9 @@
     "description": "Life-Logging- und Activity-Tracking-App für iPhone. Konzerte, Wanderungen, Restaurants, Bücher und mehr — mit GPS-Standort auf einer interaktiven Karte und als Journal-Zeitachse. Einmaliger Kauf, kein Abo, DSGVO-konform.",
     "url": "https://remember-journal.com",
     "downloadUrl": "https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_activity_de",
-    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Bayern", "addressRegion": "Bayern", "addressCountry": "DE" } },
+    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "München", "addressCountry": "DE" } },
     "offers": [
-      { "@type": "Offer", "name": "Kostenlos (bis 100 Einträge)", "price": "0", "priceCurrency": "EUR" },
-      { "@type": "Offer", "name": "Unbegrenzt (einmalig)", "price": "4.99", "priceCurrency": "EUR", "description": "Einmaliger Kauf, kein Abo, unbegrenzte Einträge" }
+      { "@type": "Offer", "name": "Kostenlos (bis 100 Einträge)", "price": "0", "priceCurrency": "EUR" }
     ]
   }
   </script>
@@ -70,7 +69,7 @@
       {
         "@type": "Question",
         "name": "Gibt es ein Abonnement?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember ist ein einmaliger Kauf. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App wirklich zu testen. Unbegrenzte Einträge kosten 4,99 € einmalig über den App Store. Keine monatliche Gebühr, keine jährliche Erneuerung, keine versteckten Kosten." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember ist ein einmaliger Kauf. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App wirklich zu testen. Unbegrenzte Einträge gibt es mit einer einmaligen Zahlung über den App Store. Keine monatliche Gebühr, keine jährliche Erneuerung, keine versteckten Kosten." }
       }
     ]
   }
@@ -238,6 +237,18 @@
     .footer-copy { font-size: 0.82rem; }
 
     :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+      .related { padding: 3.5rem 1.5rem; background: #faf7f5; }
+    .related-in { max-width: 1000px; margin: 0 auto; }
+    .related h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 1.25rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; }
+    .related-grid a { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .related-grid a:hover { border-color: #E8593C; }
+    .related-grid strong { display: block; color: #1a1a1a; font-size: 1.02rem; margin-bottom: 0.2rem; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -268,7 +279,7 @@
         <p class="hero-sub">Remember protokolliert Konzerte, Wanderungen, Restaurants, Reisen, Bücher und stille Abende — als Journal-Zeitachse und als Pins auf der Karte. Life Logging ohne Fitness-Fokus.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_activity_de" target="_blank" rel="noopener">Im App Store laden</a>
-          <p class="hero-trust">Kostenlos bis 100 Einträge · Unbegrenzt für 4,99 € einmalig · iOS 17+</p>
+          <p class="hero-trust">Kostenlos bis 100 Einträge · Unbegrenzt mit einer Zahlung · iOS 17+</p>
         </div>
       </div>
       <div class="hero-phone">
@@ -300,7 +311,7 @@
         <div class="pain-card">
           <span class="pain-icon">🔄</span>
           <h3>Schon wieder ein Abo</h3>
-          <p>Activity-Tracking-Apps verlangen zunehmend monatliche oder jährliche Gebühren. Remember ist ein einmaliger Kauf — 4,99 €, für immer. Keine Verlängerung, keine Preiserhöhung, kein Account erforderlich.</p>
+          <p>Activity-Tracking-Apps verlangen zunehmend monatliche oder jährliche Gebühren. Remember ist ein einmaliger Kauf, für immer. Keine Verlängerung, keine Preiserhöhung, kein Account erforderlich.</p>
         </div>
       </div>
     </div>
@@ -322,13 +333,13 @@
 
         <div class="feature-card">
           <div class="feature-icon">🏷️</div>
-          <h3>100 Kategorien fürs echte Leben</h3>
-          <p>Konzerte, Wandern, Kochen, Lesen, Kino, Reisen, Restaurants, Museen, Roadtrips, Gesellschaftsspiele, stille Abende zu Hause. 100 Kategorien für die ganze Breite eines Lebens — nicht nur für Fitness-Aktivitäten. Alles, was es wert ist, erinnert zu werden.</p>
+          <h3>Kategorien fürs echte Leben</h3>
+          <p>Konzerte, Wandern, Kochen, Lesen, Kino, Reisen, Restaurants, Museen, Roadtrips, Gesellschaftsspiele, stille Abende zu Hause. Kategorien für die ganze Breite eines Lebens — nicht nur für Fitness-Aktivitäten. Alles, was es wert ist, erinnert zu werden.</p>
         </div>
 
         <div class="feature-card">
           <div class="feature-icon">💎</div>
-          <h3>4,99 € einmalig. Offline. Privat.</h3>
+          <h3>Einmal zahlen. Offline. Privat.</h3>
           <p>Einmal im App Store bezahlen — Remember gehört Ihnen. Alle Daten bleiben auf Ihrem Gerät: kein Account, kein Cloud-Server, keine weitergegebenen Daten. DSGVO-konform by Design. Kostenlos bis 100 Einträge testen, bevor Sie sich entscheiden.</p>
         </div>
 
@@ -359,7 +370,7 @@
             <tr><td>Kategorien</td><td>Sportarten</td><td class="col-remember">100 Lebens-Kategorien</td></tr>
             <tr><td>Freitext / Notizen</td><td>Eingeschränkt</td><td class="col-remember"><span class="yes">✓</span> Vollständiger Journal-Text pro Eintrag</td></tr>
             <tr><td>Fotos pro Eintrag</td><td>Unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Preis</td><td>Abo oder Hardware + App-Gebühr</td><td class="col-remember">4,99 € einmalig</td></tr>
+            <tr><td>Preis</td><td>Abo oder Hardware + App-Gebühr</td><td class="col-remember">Einmal zahlen</td></tr>
             <tr><td>Kein Account erforderlich</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>Offline-first</td><td>Unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>In der EU entwickelt / DSGVO</td><td>Unterschiedlich</td><td class="col-remember"><span class="yes">✓</span> Entwickelt in Deutschland</td></tr>
@@ -405,7 +416,7 @@
       <div class="section-label">Warum ich das gebaut habe</div>
       <h2 class="section-title">Die Life-Logging-App, die ich nicht finden konnte</h2>
       <div class="story-inner">
-        <p>Remember wird von einem Indie-Studio aus den bayerischen Alpen entwickelt. Ich habe jahrelang Läufe und Wanderungen in Fitness-Apps eingetragen und dabei das Gefühl gehabt, dass die Hälfte meines Lebens unsichtbar bleibt. Das Konzert am Freitagabend. Das Restaurant in Prag, in das ich immer wiederkehren wollte. Der Nachmittag mit einem Buch im Garten. Nichts davon tauchte irgendwo auf.</p>
+        <p>Remember wird von einem kleinen Studio in München entwickelt. Ich habe jahrelang Läufe und Wanderungen in Fitness-Apps eingetragen und dabei das Gefühl gehabt, dass die Hälfte meines Lebens unsichtbar bleibt. Das Konzert am Freitagabend. Das Restaurant in Prag, in das ich immer wiederkehren wollte. Der Nachmittag mit einem Buch im Garten. Nichts davon tauchte irgendwo auf.</p>
 
         <p>Fitness-Apps sind um Sensoren herum gebaut. Sie sind gut darin, Dinge zu zählen, die der Körper automatisch tut. Aber die Aktivitäten, die ein Leben wirklich ausmachen — die man bewusst gewählt hat, an die man sich in zehn Jahren erinnern will — funktionieren anders. Sie sind manuell. Sie sind konkret. Und sie finden an Orten statt, die zählen.</p>
 
@@ -416,7 +427,7 @@
         <div class="story-sig">
           <div>
             <div class="story-sig-name">RememberApps Studio</div>
-            <div class="story-sig-text">Indie iOS Entwickler · Bayerische Alpen 🏔️</div>
+            <div class="story-sig-text">München</div>
           </div>
         </div>
       </div>
@@ -448,9 +459,22 @@
 
         <details>
           <summary>Gibt es ein Abonnement?</summary>
-          <p>Nein. Remember ist ein einmaliger Kauf. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App wirklich zu testen und zu prüfen, ob sie zum eigenen Alltag passt. Unbegrenzte Einträge kosten 4,99 € einmalig über den App Store. Keine monatliche Gebühr, keine jährliche Erneuerung, keine versteckten Kosten. Zukünftige Updates sind im Einmalpreis enthalten.</p>
+          <p>Nein. Remember ist ein einmaliger Kauf. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die App wirklich zu testen und zu prüfen, ob sie zum eigenen Alltag passt. Unbegrenzte Einträge gibt es mit einer einmaligen Zahlung über den App Store. Keine monatliche Gebühr, keine jährliche Erneuerung, keine versteckten Kosten. Zukünftige Updates sind im Einmalpreis enthalten.</p>
         </details>
 
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED -->
+  <section class="related">
+    <div class="related-in">
+      <h2>Das passt auch dazu</h2>
+      <div class="related-grid">
+        <a href="/de/"><strong>Was Remember kann</strong>Fototagebuch, Aktivitäten und Karte in einer App.</a>
+        <a href="/de/journaling-app-with-a-map/"><strong>Tagebuch mit Karte</strong>Sehen, wo die Einträge passiert sind.</a>
+        <a href="/de/memory-keeping-app/"><strong>Erinnerungen bewahren</strong>Text, Foto und Ort zusammen.</a>
+        <a href="/de/activities/tracken-ohne-zwang/"><strong>Tracken ohne Zwang</strong>Artikel aus Remember-Wissen.</a>
       </div>
     </div>
   </section>
@@ -461,7 +485,7 @@
       <h2>Beginnen Sie, das Leben festzuhalten, das Sie wirklich leben</h2>
       <p>Kostenlos testen. Kein Account. Kein Abo. Eine Karte und ein Journal für alles, was Sie erleben.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_activity_de" target="_blank" rel="noopener">Im App Store laden — Kostenlos</a>
-      <p class="cta-trust">4,99 € einmalig für unbegrenzte Einträge · Kein Abo · iOS 17+</p>
+      <p class="cta-trust">Einmal zahlen für unbegrenzte Einträge · Kein Abo · iOS 17+</p>
     </div>
   </section>
 
@@ -477,7 +501,7 @@
         <a href="/activities/activity-tracking-app/">English version</a>
         <a href="mailto:support@remember-journal.com">Support</a>
       </div>
-      <div class="footer-copy">© 2026 RememberApps Studio · Made in Bavaria 🏔️</div>
+      <div class="footer-copy">© 2026 RememberApps Studio · Made in Munich</div>
     </div>
   </footer>
 

@@ -34,13 +34,12 @@
     "name": "Remember – Life Journal",
     "operatingSystem": "iOS 17+",
     "applicationCategory": "LifestyleApplication",
-    "description": "A private journal on a map. Every entry lives where it happened — restaurants, hikes, concerts, everyday moments, all pinned in place. One-time €4.99, no subscription.",
+    "description": "A private journal on a map. Every entry lives where it happened — restaurants, hikes, concerts, everyday moments, all pinned in place. One-time payment, no subscription.",
     "url": "https://remember-journal.com",
     "downloadUrl": "https://apps.apple.com/app/id6762295068?ct=mapstr_alt",
-    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Bavaria", "addressCountry": "DE" } },
+    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Munich", "addressCountry": "DE" } },
     "offers": [
-      { "@type": "Offer", "name": "Free (up to 100 entries)", "price": "0", "priceCurrency": "EUR" },
-      { "@type": "Offer", "name": "Unlimited (one-time)", "price": "4.99", "priceCurrency": "EUR" }
+      { "@type": "Offer", "name": "Free (up to 100 entries)", "price": "0", "priceCurrency": "EUR" }
     ]
   }
   </script>
@@ -53,7 +52,7 @@
       {
         "@type": "Question",
         "name": "Is there a Mapstr alternative without a subscription?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Remember is free up to 100 entries, then a one-time €4.99 — no yearly subscription." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Remember is free up to 100 entries, then a one-time payment — no yearly subscription." }
       },
       {
         "@type": "Question",
@@ -197,6 +196,18 @@
     .footer-links a:hover { color: #fff; }
     .footer-copy { font-size: 0.82rem; }
     :focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+      .related { padding: 3.5rem 1.5rem; background: #faf7f5; }
+    .related-in { max-width: 1000px; margin: 0 auto; }
+    .related h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 1.25rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; }
+    .related-grid a { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .related-grid a:hover { border-color: #E8593C; }
+    .related-grid strong { display: block; color: #1a1a1a; font-size: 1.02rem; margin-bottom: 0.2rem; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -222,7 +233,7 @@
         <p class="hero-sub">Mapstr is great for collecting places to try. Remember is for the places you've already been — and everything you lived there.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://apps.apple.com/app/id6762295068?ct=mapstr_alt" target="_blank" rel="noopener">Try Remember Free on App Store</a>
-          <p class="hero-trust">Free up to 100 entries · Unlock unlimited for €4.99 once · iOS 17+</p>
+          <p class="hero-trust">Free up to 100 entries · Unlock unlimited with one payment · iOS 17+</p>
         </div>
       </div>
       <div class="hero-phone">
@@ -297,8 +308,8 @@
             </tr>
             <tr>
               <td>Paid model</td>
-              <td style="color:var(--muted);">Yearly subscription</td>
-              <td class="highlight">One-time €4.99</td>
+              <td style="color:var(--muted);">Subscription</td>
+              <td class="highlight">One-time payment</td>
             </tr>
             <tr>
               <td>Data storage</td>
@@ -320,17 +331,17 @@
     <div class="section-inner">
       <div class="section-label">No subscription — pay once</div>
       <h2 class="section-title">This is where a lot of people start looking</h2>
-      <p class="section-sub">Mapstr's free tier caps at 300 places, and unlocking more means Mapstr Plus, a yearly subscription. Remember works the other way: free up to 100 entries, then a single one-time €4.99 to unlock everything. No renewal, no annual bill.</p>
+      <p class="section-sub">Mapstr's free tier caps at 300 places, and unlocking more means a Mapstr Plus subscription. Remember works the other way: free up to 100 entries, then a single one-time payment to unlock everything. No renewal, no annual bill.</p>
       <div class="pain-grid">
         <div class="pain-card">
           <span class="pain-icon">💳</span>
           <h3>One payment, forever</h3>
-          <p>€4.99 once. No yearly renewal, no monthly charge, no "your plan is expiring" emails. Your journal stays yours.</p>
+          <p>One payment. No yearly renewal, no monthly charge, no "your plan is expiring" emails. Your journal stays yours.</p>
         </div>
         <div class="pain-card">
           <span class="pain-icon">🔓</span>
           <h3>Everything unlocked</h3>
-          <p>Unlimited entries, all 100 categories, no feature tiers. A one-time purchase unlocks the full app, permanently.</p>
+          <p>Unlimited entries, all categories, no feature tiers. A one-time purchase unlocks the full app, permanently.</p>
         </div>
         <div class="pain-card">
           <span class="pain-icon">📱</span>
@@ -360,7 +371,7 @@
         <div class="feature-card">
           <div class="feature-icon">🇩🇪</div>
           <h3>Made in Germany</h3>
-          <p>Developed and published from Bavaria. Fully GDPR compliant. No third-party tracking, no analytics SDKs, no ads.</p>
+          <p>Developed and published in Munich. Fully GDPR compliant. No account, no cloud, no ads.</p>
         </div>
       </div>
     </div>
@@ -385,7 +396,7 @@
         <div class="pain-card">
           <span class="pain-icon">☁️</span>
           <h3>No cross-device sync</h3>
-          <p>Your journal lives on your iPhone. There's no iCloud backup or sync to other devices in the current version.</p>
+          <p>Your journal lives on your iPhone. It does not sync to other devices.</p>
         </div>
       </div>
     </div>
@@ -396,13 +407,13 @@
       <div class="section-label">Why Remember exists</div>
       <h2 class="section-title">A journal for the life you've already lived</h2>
       <div class="story-inner">
-        <p>Remember is built by an indie studio from the Bavarian Alps. We built it for one job done well: a private, subscription-free journal of your life, on a map.</p>
+        <p>Remember is made by a small studio in Munich. We built it for one job done well: a private, subscription-free journal of your life, on a map.</p>
         <p>The idea is simple. You've already been somewhere. You lived something there. You want to remember it — not add it to a list of places to try. Remember is for that half of the map experience: the part that's about the past, not the future.</p>
         <p>Questions? Reach us directly at <a href="mailto:support@remember-journal.com" style="color:var(--coral);text-decoration:none;">support@remember-journal.com</a>.</p>
         <div class="story-sig">
           <div>
             <div class="story-sig-name">RememberApps Studio</div>
-            <div class="story-sig-text">Indie iOS Studio · Bavarian Alps 🏔️</div>
+            <div class="story-sig-text">Munich</div>
           </div>
         </div>
       </div>
@@ -417,7 +428,7 @@
       <div class="faq-grid">
         <details>
           <summary>Is there a Mapstr alternative without a subscription?</summary>
-          <p>Yes. Remember is free up to 100 entries, then a one-time €4.99 — no yearly subscription.</p>
+          <p>Yes. Remember is free up to 100 entries, then a one-time payment — no yearly subscription.</p>
         </details>
         <details>
           <summary>How is Remember different from Mapstr?</summary>
@@ -439,12 +450,25 @@
     </div>
   </section>
 
+  <!-- RELATED -->
+  <section class="related">
+    <div class="related-in">
+      <h2>Related pages</h2>
+      <div class="related-grid">
+        <a href="/"><strong>What Remember does</strong>Photo journal, activities and map in one app.</a>
+        <a href="/journaling-app-with-a-map/"><strong>Journal with a map</strong>See where your entries happened.</a>
+        <a href="/travel-journal/"><strong>Travel journal</strong>Keep your trips, place by place.</a>
+        <a href="/places/remember-every-restaurant/"><strong>Remember every restaurant</strong>Article from Remember knowledge.</a>
+      </div>
+    </div>
+  </section>
+
   <section class="cta-section">
     <div class="section-inner">
       <h2>Try Remember free on the App Store →</h2>
-      <p>Made in Bavaria by an independent developer. No ads, no account, no subscription.</p>
+      <p>Made in Munich. No ads, no account, no subscription.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?ct=mapstr_alt" target="_blank" rel="noopener">Download on App Store — Free</a>
-      <p class="cta-trust">Free to 100 entries · €4.99 once for unlimited · iOS 17+</p>
+      <p class="cta-trust">Free to 100 entries · one payment for unlimited · iOS 17+</p>
     </div>
   </section>
 
@@ -463,7 +487,7 @@
         <a href="/datenschutz.html">Privacy</a>
         <a href="/de/mapstr-alternative/">Deutsche Version</a>
       </div>
-      <div class="footer-copy">© 2026 RememberApps Studio · Made in Bavaria 🏔️</div>
+      <div class="footer-copy">© 2026 RememberApps Studio · Made in Munich</div>
     </div>
   </footer>
 

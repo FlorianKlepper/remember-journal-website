@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Remember — die Memory-Keeping-App für Ihr ganzes Leben</title>
-  <meta name="description" content="Remember ist eine Memory-Keeping-App, die Worte, Orte und Aktivitäten vereint — als Journal und auf einer Karte. Privat, offline, kein Abo. Einmalig €4,99.">
+  <meta name="description" content="Remember ist eine Memory-Keeping-App, die Worte, Orte und Aktivitäten vereint — als Journal und auf einer Karte. Privat, offline, kein Abo. Einmal zahlen.">
 
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -37,10 +37,9 @@
     "description": "Eine Memory-Keeping-App für iPhone, die Journal, Orte und Aktivitäten vereint. Was man geschrieben hat, wo man war und was man getan hat — als Timeline und auf einer interaktiven Karte. Privat, offline-fähig, Einmalpreis, kein Abo.",
     "url": "https://remember-journal.com",
     "downloadUrl": "https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_memory_de",
-    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "Bayern", "addressCountry": "DE" } },
+    "author": { "@type": "Organization", "name": "RememberApps Studio", "address": { "@type": "PostalAddress", "addressLocality": "München", "addressCountry": "DE" } },
     "offers": [
-      { "@type": "Offer", "name": "Kostenlos (bis 100 Einträge)", "price": "0", "priceCurrency": "EUR" },
-      { "@type": "Offer", "name": "Unbegrenzt (einmalig)", "price": "4.99", "priceCurrency": "EUR", "description": "Einmaliger Kauf, kein Abo, unbegrenzte Einträge dauerhaft" }
+      { "@type": "Offer", "name": "Kostenlos (bis 100 Einträge)", "price": "0", "priceCurrency": "EUR" }
     ]
   }
   </script>
@@ -54,7 +53,7 @@
       {
         "@type": "Question",
         "name": "Ist Remember eine Scrapbook- oder Foto-App?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember ist eine Memory-Keeping-App, die auf schriftlichen Einträgen aufbaut — Tagebuchnotizen, besuchte Orte und protokollierte Aktivitäten — mit einem optionalen Foto je Eintrag. Es geht nicht um Foto-Collagen oder gedruckte Alben. Der Fokus liegt darauf, festzuhalten, was passiert ist, wo und wie es sich angefühlt hat — in einem Format, das Jahre später durchsuchbar und abrufbar ist." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember ist eine Memory-Keeping-App, die auf schriftlichen Einträgen aufbaut — Tagebuchnotizen, besuchte Orte und protokollierte Aktivitäten — mit einem optionalen Foto je Eintrag. Es geht nicht um Foto-Collagen oder gedruckte Alben. Der Fokus liegt darauf, festzuhalten, was passiert ist, wo und wie es sich angefühlt hat — in einem Format, das Jahre später abrufbar ist." }
       },
       {
         "@type": "Question",
@@ -64,12 +63,12 @@
       {
         "@type": "Question",
         "name": "Gibt es ein Abonnement?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember kostet einmalig €4,99 über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine In-App-Werbung." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Nein. Remember ist ein Einmalkauf über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine In-App-Werbung." }
       },
       {
         "@type": "Question",
         "name": "Sind meine Daten privat? Funktioniert die App offline?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Ja, beides. Alle Daten werden lokal auf dem iPhone gespeichert — es gibt keinen Remember-Server, keine Werbung, kein Tracking und kein Konto. Die App funktioniert vollständig offline: Einträge erstellen, Notizen schreiben, Fotos hinzufügen und GPS-Koordinaten aufzeichnen ohne Signal. Entwickelt in München, vollständig DSGVO-konform. Synchronisierung über Apple iCloud optional." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Ja, beides. Alle Daten werden lokal auf dem iPhone gespeichert — es gibt keinen Remember-Server, keine Werbung und kein Konto. Die App funktioniert vollständig offline: Einträge erstellen, Notizen schreiben, Fotos hinzufügen und GPS-Koordinaten aufzeichnen ohne Signal. Entwickelt in München, vollständig DSGVO-konform. Eine Synchronisation auf andere Geräte gibt es nicht." }
       }
     ]
   }
@@ -234,6 +233,19 @@
     .footer-nav-group a:hover { color: #fff; }
     .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding-top: 1.5rem; font-size: 0.8rem; text-align: center; }
     @media (min-width: 640px) { .footer-bottom { text-align: left; } }
+    footer nav { position: static; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; }
+      .related { padding: 3.5rem 1.5rem; background: #faf7f5; }
+    .related-in { max-width: 1000px; margin: 0 auto; }
+    .related h2 { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.01em; margin: 0 0 1.25rem; }
+    .related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 0.9rem; }
+    .related-grid a { display: block; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 1.1rem 1.2rem; text-decoration: none; color: #4b5563; font-size: 0.95rem; line-height: 1.5; }
+    .related-grid a:hover { border-color: #E8593C; }
+    .related-grid strong { display: block; color: #1a1a1a; font-size: 1.02rem; margin-bottom: 0.2rem; }
+      @media (max-width: 640px) {
+      table th, table td, .compare-table th, .compare-table td { padding: 0.6rem 0.45rem; font-size: 0.78rem; line-height: 1.4; letter-spacing: 0; text-transform: none; hyphens: auto; overflow-wrap: anywhere; }
+      table td:first-child, .compare-table td:first-child { white-space: normal; }
+      table, .compare-table { table-layout: fixed; }
+    }
   </style>
 </head>
 <body>
@@ -266,7 +278,7 @@
         <p class="hero-sub">Ihre Erinnerungen sind mehr als eine Fotorolle — Worte, Orte und Aktivitäten, alles an einem Ort. Als Journal, auf einer Karte, als Leben, auf das Sie zurückblicken können.</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_memory_de" target="_blank" rel="noopener">Im App Store laden</a>
-          <p class="hero-trust">Kostenlos bis 100 Einträge · Unbegrenzt für einmalig €4,99 · iOS 17+</p>
+          <p class="hero-trust">Kostenlos bis 100 Einträge · Unbegrenzt mit einer Zahlung · iOS 17+</p>
         </div>
       </div>
       <div class="hero-phone">
@@ -293,7 +305,7 @@
         <div class="pain-card">
           <span class="pain-icon">📝</span>
           <h3>Notizen überall verstreut</h3>
-          <p>Tagebucheinträge in einer App. Restaurantnamen in einer anderen. Reisenotizen in einer dritten. Nichts davon ist mit dem Ort verknüpft, an dem es passiert ist. Remember bringt es zusammen: was man geschrieben hat, wo man war und was man getan hat — in einem durchsuchbaren, kartenverknüpften Archiv.</p>
+          <p>Tagebucheinträge in einer App. Restaurantnamen in einer anderen. Reisenotizen in einer dritten. Nichts davon ist mit dem Ort verknüpft, an dem es passiert ist. Remember bringt es zusammen: was man geschrieben hat, wo man war und was man getan hat — in einem kartenverknüpften Archiv.</p>
         </div>
         <div class="pain-card">
           <span class="pain-icon">🗺️</span>
@@ -303,7 +315,7 @@
         <div class="pain-card">
           <span class="pain-icon">🔒</span>
           <h3>Ihre Erinnerungen gehören Ihnen</h3>
-          <p>Soziale Apps und Cloud-Fotodienste speichern Daten auf ihren Servern für ihr Geschäftsmodell. Remember speichert alles lokal auf dem iPhone. Keine Werbung, kein Tracking, kein Konto. Entwickelt in München, vollständig DSGVO-konform.</p>
+          <p>Soziale Apps und Cloud-Fotodienste speichern Daten auf ihren Servern für ihr Geschäftsmodell. Remember speichert alles lokal auf dem iPhone. Keine Werbung, kein Konto. Entwickelt in München, vollständig DSGVO-konform.</p>
         </div>
       </div>
     </div>
@@ -319,7 +331,7 @@
         <div class="feature-card">
           <div class="feature-icon">📖</div>
           <h3>Drei in einem</h3>
-          <p>Einen Tagebucheintrag mit Gedanken schreiben. Ein Restaurant hinzufügen, das man erinnern möchte. Eine Wanderung, ein Konzert, ein Buch, ein Wochenendtrip festhalten. Jeder Eintragstyp lebt in derselben App, gemeinsam durchsuchbar, verbunden durch Datum und Ort.</p>
+          <p>Einen Tagebucheintrag mit Gedanken schreiben. Ein Restaurant hinzufügen, das man erinnern möchte. Eine Wanderung, ein Konzert, ein Buch, ein Wochenendtrip festhalten. Jeder Eintragstyp lebt in derselben App, verbunden durch Datum und Ort.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🗺️</div>
@@ -329,7 +341,7 @@
         <div class="feature-card">
           <div class="feature-icon">✈️</div>
           <h3>Privat, offline, einmalig</h3>
-          <p>Alle Daten auf dem iPhone. Kein Remember-Server, kein Konto, kein Tracking. Vollständig offline nutzbar — Einträge erstellen, Notizen schreiben, GPS aufzeichnen ohne Signal. Einmalig €4,99 schaltet unbegrenzte Einträge frei. Kein Abo, keine jährliche Erneuerung.</p>
+          <p>Alle Daten auf dem iPhone. Kein Remember-Server, kein Konto. Vollständig offline nutzbar — Einträge erstellen, Notizen schreiben, GPS aufzeichnen ohne Signal. Eine einmalige Zahlung schaltet unbegrenzte Einträge frei. Kein Abo, keine jährliche Erneuerung.</p>
         </div>
       </div>
     </div>
@@ -352,15 +364,14 @@
           </thead>
           <tbody>
             <tr><td>Hauptformat</td><td>Foto-Collagen / Alben</td><td class="col-remember">Schriftliche Einträge + optionales Foto</td></tr>
-            <tr><td>Worte und Notizen je Erinnerung</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>GPS-Standort je Eintrag</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Interaktive Karte aller Einträge</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Journal + Orte + Aktivitäten</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>100 Aktivitätskategorien</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Volltextsuche über alle Einträge</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Offline nutzbar</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Daten lokal gespeichert (DSGVO)</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
-            <tr><td>Kein Konto nötig</td><td><span class="no">✗</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Worte und Notizen je Erinnerung</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>GPS-Standort je Eintrag</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Interaktive Karte aller Einträge</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Journal + Orte + Aktivitäten</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Aktivitätskategorien</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Offline nutzbar</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Daten lokal gespeichert (DSGVO)</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
+            <tr><td>Kein Konto nötig</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>Kein Abo</td><td>unterschiedlich</td><td class="col-remember"><span class="yes">✓</span></td></tr>
             <tr><td>Fotos je Eintrag</td><td><span class="yes">✓</span></td><td class="col-remember"><span class="yes">✓</span></td></tr>
           </tbody>
@@ -405,17 +416,17 @@
       <div class="section-label">Warum ich das gebaut habe</div>
       <h2 class="section-title">Eine Memory-Keeping-App rund um die Karte, die ich immer wollte</h2>
       <div class="story-inner">
-        <p>Remember wird von einem Indie-Studio aus den bayerischen Alpen entwickelt. Einige Jahre lang führte ich ein Tagebuch, hielt Orte in einer Notizen-App fest und protokollierte Aktivitäten anderswo. Das Problem: Nichts kommunizierte mit dem anderen. Ich erinnerte mich daran, eine Stadt besucht zu haben, aber verlor den Restaurantnamen. Ich hatte einen Tagebucheintrag von einer Reise, aber keine Aufzeichnung, wo ich tatsächlich war.</p>
+        <p>Remember wird von einem kleinen Studio in München entwickelt. Einige Jahre lang führte ich ein Tagebuch, hielt Orte in einer Notizen-App fest und protokollierte Aktivitäten anderswo. Das Problem: Nichts kommunizierte mit dem anderen. Ich erinnerte mich daran, eine Stadt besucht zu haben, aber verlor den Restaurantnamen. Ich hatte einen Tagebucheintrag von einer Reise, aber keine Aufzeichnung, wo ich tatsächlich war.</p>
 
         <p>Was ich wollte, war ein Ort für alles — und ich wollte es auf einer Karte sehen können. Nicht weil Karten ein Feature sind, sondern weil mein Gedächtnis räumlich funktioniert. Wenn ich einen Pin auf einer Karte sehe, kommt die daran geknüpfte Erinnerung vollständiger zurück als beim Lesen eines Listeneintrags.</p>
 
         <p>Also baute ich Remember um genau das herum. Die Kartenansicht kam zuerst. Jeder Tagebucheintrag, jeder Ort und jede Aktivität bekommt einen GPS-Standort. Herauszoomen und Jahre des eigenen Lebens als Geografie sehen — jede Stadt, jeden Trail, jeden Ort, der zählte. In jeden beliebigen Ort hineinzoomen und jede Erinnerung von dort finden.</p>
 
-        <p>Ich entschied mich auch gegen ein Abo. Eine Memory-Keeping-App ist etwas Persönliches — ein Protokoll des eigenen Lebens. Es sollte etwas sein, das man besitzt, nicht mietet. Remember kostet einmalig €4,99. Das war's.</p>
+        <p>Ich entschied mich auch gegen ein Abo. Eine Memory-Keeping-App ist etwas Persönliches — ein Protokoll des eigenen Lebens. Es sollte etwas sein, das man besitzt, nicht mietet. Remember ist ein Einmalkauf. Das war's.</p>
 
         <div class="story-sig">
           <div class="story-sig-name">RememberApps Studio</div>
-          <div class="story-sig-text">Indie-iOS-Entwickler · Bayerische Alpen 🏔️</div>
+          <div class="story-sig-text">München</div>
         </div>
       </div>
     </div>
@@ -431,7 +442,7 @@
 
         <details>
           <summary>Ist Remember eine Scrapbook- oder Foto-App?</summary>
-          <p>Nein. Remember ist eine Memory-Keeping-App, die auf schriftlichen Einträgen aufbaut — Tagebuchnotizen, besuchte Orte und protokollierte Aktivitäten — mit einem optionalen Foto je Eintrag. Es geht nicht um Foto-Collagen oder gedruckte Alben. Der Fokus liegt darauf, festzuhalten, was passiert ist, wo und wie es sich angefühlt hat — in einem Format, das Jahre später durchsuchbar und abrufbar ist. Fotos sind unterstützt, aber sie sind Kontext — nicht das Produkt.</p>
+          <p>Nein. Remember ist eine Memory-Keeping-App, die auf schriftlichen Einträgen aufbaut — Tagebuchnotizen, besuchte Orte und protokollierte Aktivitäten — mit einem optionalen Foto je Eintrag. Es geht nicht um Foto-Collagen oder gedruckte Alben. Der Fokus liegt darauf, festzuhalten, was passiert ist, wo und wie es sich angefühlt hat — in einem Format, das Jahre später abrufbar ist. Fotos sind unterstützt, aber sie sind Kontext — nicht das Produkt.</p>
         </details>
 
         <details>
@@ -441,12 +452,12 @@
 
         <details>
           <summary>Gibt es ein Abonnement?</summary>
-          <p>Nein. Remember kostet einmalig €4,99 über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die vollständige Erfahrung über Wochen oder Monate auszuprobieren. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine In-App-Werbung.</p>
+          <p>Nein. Remember ist ein Einmalkauf über den App Store. Die kostenlose Version unterstützt bis zu 100 Einträge — genug, um die vollständige Erfahrung über Wochen oder Monate auszuprobieren. Eine Zahlung schaltet unbegrenzte Einträge dauerhaft frei. Keine jährliche Erneuerung, keine Preiserhöhungen, keine In-App-Werbung.</p>
         </details>
 
         <details>
           <summary>Sind meine Daten privat? Funktioniert die App offline?</summary>
-          <p>Ja, beides. Alle Daten werden lokal auf dem iPhone gespeichert — es gibt keinen Remember-Server, keine Werbung, kein Daten-Tracking durch Dritte und kein erforderliches Konto. Einträge erstellen, Notizen schreiben, Fotos hinzufügen und GPS-Koordinaten aufzeichnen funktioniert vollständig offline. Die Synchronisierung erfolgt über Apple iCloud auf Wunsch. Entwickelt in München, vollständig DSGVO-konform.</p>
+          <p>Ja, beides. Alle Daten werden lokal auf dem iPhone gespeichert — es gibt keinen Remember-Server, keine Werbung und kein Konto. Einträge erstellen, Notizen schreiben, Fotos hinzufügen und GPS-Koordinaten aufzeichnen funktioniert vollständig offline. Eine Synchronisation auf andere Geräte gibt es nicht. Entwickelt in München, vollständig DSGVO-konform.</p>
         </details>
 
       </div>
@@ -479,13 +490,26 @@
     </div>
   </section>
 
+  <!-- RELATED -->
+  <section class="related">
+    <div class="related-in">
+      <h2>Das passt auch dazu</h2>
+      <div class="related-grid">
+        <a href="/de/"><strong>Was Remember kann</strong>Fototagebuch, Aktivitäten und Karte in einer App.</a>
+        <a href="/de/activities/activity-tracking-app/"><strong>Aktivitäten festhalten</strong>Für alles, was man macht, nicht nur Sport.</a>
+        <a href="/de/digital-journal-no-subscription/"><strong>Ohne Abo</strong>Kostenlos starten, einmal freischalten.</a>
+        <a href="/de/science/wissenschaft-des-gedaechtnisses/"><strong>Wie Erinnerung funktioniert</strong>Artikel aus Remember-Wissen.</a>
+      </div>
+    </div>
+  </section>
+
   <!-- FINAL CTA -->
   <section class="cta-section">
     <div class="section-inner">
       <h2>Erinnerungen festhalten — kostenlos starten</h2>
       <p>Remember herunterladen und beginnen, das eigene Leben festzuhalten — in Worten, auf einer Karte, an einem Ort. Kein Konto, kein Abo.</p>
       <a class="btn-white" href="https://apps.apple.com/app/id6762295068?pt=PROVIDER&ct=lp_memory_de" target="_blank" rel="noopener">Im App Store laden — Kostenlos</a>
-      <p class="cta-trust">Einmalig €4,99 für unbegrenzte Einträge. Kein Abo. iOS 17+.</p>
+      <p class="cta-trust">Einmal zahlen für unbegrenzte Einträge. Kein Abo. iOS 17+.</p>
     </div>
   </section>
 
@@ -525,7 +549,7 @@
         </nav>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 RememberApps Studio · Made in Bavaria 🏔️</p>
+        <p>© 2026 RememberApps Studio · Made in Munich</p>
       </div>
     </div>
   </footer>
