@@ -235,6 +235,10 @@
     :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
       @media (max-width: 480px) { .nav-inner { gap: .5rem; padding: 0 1rem; } .nav-right { gap: .4rem; } .nav-cta { padding-inline: .7rem; } }
     footer nav { position: static; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border: 0; }
+      .store-badge { display: inline-block; line-height: 0; border-radius: 10px; transition: transform 0.15s; }
+    .store-badge:hover { transform: translateY(-2px); }
+    .store-badge img { height: 56px; width: auto; max-width: 100%; display: block; }
+      @media (max-width: 479px) { .nav-inner { padding: 0 1rem; gap: 0.5rem; } .nav-right { gap: 0.2rem; } .nav-lang.active { display: none; } }
   </style>
 </head>
 <body>
@@ -402,13 +406,7 @@
             <p class="app-ps-label">Die App</p>
             <h2 id="app-heading">Ein privates Tagebuch fürs iPhone</h2>
             <p class="app-desc">Remember ist ein privates Tagebuch fürs iPhone. Du schreibst einen Eintrag mit Text und Foto, wählst eine Kategorie und speicherst den Ort, an dem es passiert ist. Später siehst du deine Einträge auf der Karte und in der Liste, unter „Mein Leben“ siehst du, was du erlebt hast. Es gibt kein Konto und keine Cloud: Deine Einträge bleiben auf deinem Gerät. Du startest kostenlos und schaltest einmal frei, ohne Abo.</p>
-            <a class="app-store-btn" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener" aria-label="Remember im App Store laden">
-              <span class="app-store-icon" aria-hidden="true"></span>
-              <span class="app-store-text">
-                <small>Laden im</small>
-                App Store
-              </span>
-            </a>
+            <a class="store-badge" href="https://apps.apple.com/app/id6762295068" target="_blank" rel="noopener"><img src="/images/badge-appstore-de.svg" alt="Laden im App Store" width="169" height="56"></a>
             <p class="app-proof">Einmal zahlen · Lebenslang nutzbar · Kein Abo · Kein Konto · Deine Einträge bleiben auf deinem Gerät</p>
           </div>
           <div class="app-visual">
